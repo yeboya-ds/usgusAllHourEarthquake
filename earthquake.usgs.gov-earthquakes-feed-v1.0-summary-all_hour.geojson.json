@@ -1,421 +1,53 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1795966760000,
+    "generated": 1796066662000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 10
+    "count": 1
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.69,
-        "place": "8 km WSW of Manhattan Beach, CA",
-        "time": 1795966464870,
-        "updated": 1795966668379,
+        "mag": 1.6,
+        "place": "22 km SE of Chickaloon, Alaska",
+        "time": 1796065054610,
+        "updated": 1796065164103,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582792",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582792.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsnfpj",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xsnfpj.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 44,
-        "net": "ci",
-        "code": "41582792",
-        "ids": ",ci41582792,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 64,
-        "dmin": 0.09407,
-        "rms": 0.25,
-        "gap": 113,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.7 - 8 km WSW of Manhattan Beach, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.49083,
-          33.8665,
-          10.66
-        ]
-      },
-      "id": "ci41582792"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.89,
-        "place": "4 km WSW of Aguanga, CA",
-        "time": 1795966030610,
-        "updated": 1795966230712,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582784",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582784.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 12,
-        "net": "ci",
-        "code": "41582784",
-        "ids": ",ci41582784,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 42,
-        "dmin": 0.05437,
-        "rms": 0.18,
-        "gap": 38,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 0.9 - 4 km WSW of Aguanga, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.90567,
-          33.4275,
-          10.63
-        ]
-      },
-      "id": "ci41582784"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.53,
-        "place": "8 km SSE of Lake Henshaw, CA",
-        "time": 1795965742670,
-        "updated": 1795965944744,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582776",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582776.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 4,
-        "net": "ci",
-        "code": "41582776",
-        "ids": ",ci41582776,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 23,
-        "dmin": 0.06395,
-        "rms": 0.12,
-        "gap": 63,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 0.5 - 8 km SSE of Lake Henshaw, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.71967,
-          33.179,
-          10.66
-        ]
-      },
-      "id": "ci41582776"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.5,
-        "place": "70 km WSW of Modisi, Indonesia",
-        "time": 1795965542767,
-        "updated": 1795966432040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uebr",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uebr.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 312,
-        "net": "us",
-        "code": "6000uebr",
-        "ids": ",us6000uebr,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 37,
-        "dmin": 6.567,
-        "rms": 1.06,
-        "gap": 69,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.5 - 70 km WSW of Modisi, Indonesia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          123.8897,
-          0.1226,
-          168.059
-        ]
-      },
-      "id": "us6000uebr"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.56,
-        "place": "9 km W of Calipatria, CA",
-        "time": 1795964988970,
-        "updated": 1795965198517,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582768",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582768.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 37,
-        "net": "ci",
-        "code": "41582768",
-        "ids": ",ci41582768,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 42,
-        "dmin": 0.0228,
-        "rms": 0.24,
-        "gap": 41,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.6 - 9 km W of Calipatria, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -115.60733,
-          33.12133,
-          7.87
-        ]
-      },
-      "id": "ci41582768"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.18,
-        "place": "3 km WSW of Anza, CA",
-        "time": 1795964834670,
-        "updated": 1795965036608,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582760",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582760.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 0,
-        "net": "ci",
-        "code": "41582760",
-        "ids": ",ci41582760,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 22,
-        "dmin": 0.03823,
-        "rms": 0.1,
-        "gap": 54,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 0.2 - 3 km WSW of Anza, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.7045,
-          33.53867,
-          6.63
-        ]
-      },
-      "id": "ci41582760"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.77,
-        "place": "2 km NNE of The Geysers, CA",
-        "time": 1795964114480,
-        "updated": 1795964211588,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471416",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75471416.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 9,
-        "net": "nc",
-        "code": "75471416",
-        "ids": ",nc75471416,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 10,
-        "dmin": 0.007658,
-        "rms": 0.02,
-        "gap": 96,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 0.8 - 2 km NNE of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.750503540039,
-          38.7980003356934,
-          1.37999999523163
-        ]
-      },
-      "id": "nc75471416"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.16,
-        "place": "8 km WNW of Olancha, CA",
-        "time": 1795963947310,
-        "updated": 1795964160384,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582736",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582736.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 21,
-        "net": "ci",
-        "code": "41582736",
-        "ids": ",ci41582736,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 11,
-        "dmin": 0.2996,
-        "rms": 0.18,
-        "gap": 171,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.2 - 8 km WNW of Olancha, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.086,
-          36.30117,
-          8.45
-        ]
-      },
-      "id": "ci41582736"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3,
-        "place": "34 km E of Denali National Park, Alaska",
-        "time": 1795963491040,
-        "updated": 1795963744286,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xqitxb",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xqitxb.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 138,
+        "sig": 39,
         "net": "ak",
-        "code": "a2026xqitxb",
-        "ids": ",aka2026xqitxb,",
+        "code": "a2026xsnfpj",
+        "ids": ",aka2026xsnfpj,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 114,
-        "dmin": 0.5,
-        "rms": 1.4,
-        "gap": 48,
+        "nst": 15,
+        "dmin": 0.2,
+        "rms": 0.7,
+        "gap": 99,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 3.0 - 34 km E of Denali National Park, Alaska"
+        "title": "M 1.6 - 22 km SE of Chickaloon, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.04,
-          63.582,
-          5
+          -148.114,
+          61.684,
+          13
         ]
       },
-      "id": "aka2026xqitxb"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.94,
-        "place": "6 km E of Cabazon, CA",
-        "time": 1795963315870,
-        "updated": 1795963526040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582728",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582728.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 14,
-        "net": "ci",
-        "code": "41582728",
-        "ids": ",ci41582728,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 12,
-        "dmin": 0.2976,
-        "rms": 0.25,
-        "gap": 244,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 0.9 - 6 km E of Cabazon, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.72133,
-          33.9235,
-          29.22
-        ]
-      },
-      "id": "ci41582728"
+      "id": "aka2026xsnfpj"
     }
-  ],
-  "bbox": [
-    -151.04,
-    0.1226,
-    1.3799999952316,
-    123.8897,
-    63.582,
-    168.059
   ]
 }
