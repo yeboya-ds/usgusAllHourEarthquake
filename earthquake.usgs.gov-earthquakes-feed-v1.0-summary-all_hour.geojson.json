@@ -1,53 +1,341 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796066662000,
+    "generated": 1796179848000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 1
+    "count": 8
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.6,
-        "place": "22 km SE of Chickaloon, Alaska",
-        "time": 1796065054610,
-        "updated": 1796065164103,
+        "mag": 2.36,
+        "place": "30 km ESE of Rio Dell, CA",
+        "time": 1796179598840,
+        "updated": 1796179832680,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsnfpj",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xsnfpj.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472621",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75472621.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 39,
-        "net": "ak",
-        "code": "a2026xsnfpj",
-        "ids": ",aka2026xsnfpj,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 15,
-        "dmin": 0.2,
-        "rms": 0.7,
-        "gap": 99,
-        "magType": "ml",
+        "sig": 86,
+        "net": "nc",
+        "code": "75472621",
+        "ids": ",nc75472621,",
+        "sources": ",nc,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
+        "nst": 29,
+        "dmin": 0.04257,
+        "rms": 0.14,
+        "gap": 52,
+        "magType": "md",
         "type": "earthquake",
-        "title": "M 1.6 - 22 km SE of Chickaloon, Alaska"
+        "title": "M 2.4 - 30 km ESE of Rio Dell, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -148.114,
-          61.684,
-          13
+          -123.766502380371,
+          40.4366683959961,
+          28.8700008392334
         ]
       },
-      "id": "aka2026xsnfpj"
+      "id": "nc75472621"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.69,
+        "place": "6 km W of Manhattan Beach, CA",
+        "time": 1796178770790,
+        "updated": 1796178985564,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584272",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41584272.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 44,
+        "net": "ci",
+        "code": "41584272",
+        "ids": ",ci41584272,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 56,
+        "dmin": 0.07214,
+        "rms": 0.24,
+        "gap": 143,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.7 - 6 km W of Manhattan Beach, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.47033,
+          33.88117,
+          13.1
+        ]
+      },
+      "id": "ci41584272"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.7,
+        "place": "9 km WNW of Cobb, CA",
+        "time": 1796178413060,
+        "updated": 1796178508063,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472616",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75472616.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 8,
+        "net": "nc",
+        "code": "75472616",
+        "ids": ",nc75472616,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 11,
+        "dmin": 0.01547,
+        "rms": 0.02,
+        "gap": 88,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.7 - 9 km WNW of Cobb, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.822998046875,
+          38.839168548584,
+          1.86000001430511
+        ]
+      },
+      "id": "nc75472616"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.97,
+        "place": "8 km NW of The Geysers, CA",
+        "time": 1796177771360,
+        "updated": 1796177867861,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472611",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75472611.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 14,
+        "net": "nc",
+        "code": "75472611",
+        "ids": ",nc75472611,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 12,
+        "dmin": 0.01644,
+        "rms": 0.01,
+        "gap": 75,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.0 - 8 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.816329956055,
+          38.8306655883789,
+          1.5
+        ]
+      },
+      "id": "nc75472611"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "285 km ESE of Attu Station, Alaska",
+        "time": 1796177729307,
+        "updated": 1796179028040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueye",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueye.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "6000ueye",
+        "ids": ",us6000ueye,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 35,
+        "dmin": 1.226,
+        "rms": 0.96,
+        "gap": 211,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 285 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.7419,
+          51.4991,
+          35
+        ]
+      },
+      "id": "us6000ueye"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.3,
+        "place": "52 km NNW of Aleneva, Alaska",
+        "time": 1796177618153,
+        "updated": 1796177734435,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuxugr",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xuxugr.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 81,
+        "net": "ak",
+        "code": "a2026xuxugr",
+        "ids": ",aka2026xuxugr,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 30,
+        "dmin": 0.5,
+        "rms": 0.4,
+        "gap": 94,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.3 - 52 km NNW of Aleneva, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.234,
+          58.501,
+          65
+        ]
+      },
+      "id": "aka2026xuxugr"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.3,
+        "place": "72 km W of Salamatof, Alaska",
+        "time": 1796176617031,
+        "updated": 1796176875576,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuxfwg",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xuxfwg.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 81,
+        "net": "ak",
+        "code": "a2026xuxfwg",
+        "ids": ",aka2026xuxfwg,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 41,
+        "dmin": 0.1,
+        "rms": 0.6,
+        "gap": 93,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.3 - 72 km W of Salamatof, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.644,
+          60.659,
+          136.7
+        ]
+      },
+      "id": "aka2026xuxfwg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.5,
+        "place": "28 km WNW of Petersville, Alaska",
+        "time": 1796176322139,
+        "updated": 1796176494884,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuxbnu",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xuxbnu.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 96,
+        "net": "ak",
+        "code": "a2026xuxbnu",
+        "ids": ",aka2026xuxbnu,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 48,
+        "dmin": 0.2,
+        "rms": 0.7,
+        "gap": 78,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.5 - 28 km WNW of Petersville, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.297,
+          62.559,
+          91.2
+        ]
+      },
+      "id": "aka2026xuxbnu"
     }
+  ],
+  "bbox": [
+    -153.234,
+    33.88117,
+    1.5,
+    176.7419,
+    62.559,
+    136.7
   ]
 }
