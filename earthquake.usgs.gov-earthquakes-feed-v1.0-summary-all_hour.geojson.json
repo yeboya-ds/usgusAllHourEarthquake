@@ -1,341 +1,261 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796179848000,
+    "generated": 1796283528000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 8
+    "count": 6
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.36,
-        "place": "30 km ESE of Rio Dell, CA",
-        "time": 1796179598840,
-        "updated": 1796179832680,
+        "mag": 2.24,
+        "place": "10 km NE of Pāhala, Hawaii",
+        "time": 1796282852920,
+        "updated": 1796283058850,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472621",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75472621.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75079597",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75079597.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 86,
+        "sig": 77,
+        "net": "hv",
+        "code": "75079597",
+        "ids": ",hv75079597,",
+        "sources": ",hv,",
+        "types": ",origin,phase-data,",
+        "nst": 39,
+        "dmin": 0.03368,
+        "rms": 0.159999996,
+        "gap": 82,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.2 - 10 km NE of Pāhala, Hawaii"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.404663085938,
+          19.2706661224365,
+          29.1599998474121
+        ]
+      },
+      "id": "hv75079597"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.85,
+        "place": "21 km WNW of Kalaoa, Hawaii",
+        "time": 1796281293220,
+        "updated": 1796281498620,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75079587",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75079587.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 53,
+        "net": "hv",
+        "code": "75079587",
+        "ids": ",hv75079587,",
+        "sources": ",hv,",
+        "types": ",origin,phase-data,",
+        "nst": 15,
+        "dmin": 0.3377,
+        "rms": 0.209999993,
+        "gap": 292,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.9 - 21 km WNW of Kalaoa, Hawaii"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.162826538086,
+          19.8234996795654,
+          14.8400001525879
+        ]
+      },
+      "id": "hv75079587"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.09,
+        "place": "11 km NW of Pinnacles, CA",
+        "time": 1796281283730,
+        "updated": 1796281516160,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473071",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75473071.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 67,
         "net": "nc",
-        "code": "75472621",
-        "ids": ",nc75472621,",
+        "code": "75473071",
+        "ids": ",nc75473071,",
         "sources": ",nc,",
         "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
-        "nst": 29,
-        "dmin": 0.04257,
-        "rms": 0.14,
-        "gap": 52,
+        "nst": 44,
+        "dmin": 0.04829,
+        "rms": 0.25,
+        "gap": 42,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 2.4 - 30 km ESE of Rio Dell, CA"
+        "title": "M 2.1 - 11 km NW of Pinnacles, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.766502380371,
-          40.4366683959961,
-          28.8700008392334
+          -121.232666015625,
+          36.6015014648438,
+          5.57999992370605
         ]
       },
-      "id": "nc75472621"
+      "id": "nc75473071"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.69,
-        "place": "6 km W of Manhattan Beach, CA",
-        "time": 1796178770790,
-        "updated": 1796178985564,
+        "mag": 1.9,
+        "place": "11 km NW of Point MacKenzie, Alaska",
+        "time": 1796280928689,
+        "updated": 1796281129318,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584272",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41584272.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxdfez",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xxdfez.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 44,
-        "net": "ci",
-        "code": "41584272",
-        "ids": ",ci41584272,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 56,
-        "dmin": 0.07214,
-        "rms": 0.24,
-        "gap": 143,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.7 - 6 km W of Manhattan Beach, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.47033,
-          33.88117,
-          13.1
-        ]
-      },
-      "id": "ci41584272"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.7,
-        "place": "9 km WNW of Cobb, CA",
-        "time": 1796178413060,
-        "updated": 1796178508063,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472616",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75472616.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 8,
-        "net": "nc",
-        "code": "75472616",
-        "ids": ",nc75472616,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 11,
-        "dmin": 0.01547,
-        "rms": 0.02,
-        "gap": 88,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 0.7 - 9 km WNW of Cobb, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.822998046875,
-          38.839168548584,
-          1.86000001430511
-        ]
-      },
-      "id": "nc75472616"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.97,
-        "place": "8 km NW of The Geysers, CA",
-        "time": 1796177771360,
-        "updated": 1796177867861,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472611",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75472611.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 14,
-        "net": "nc",
-        "code": "75472611",
-        "ids": ",nc75472611,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 12,
-        "dmin": 0.01644,
-        "rms": 0.01,
-        "gap": 75,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 1.0 - 8 km NW of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.816329956055,
-          38.8306655883789,
-          1.5
-        ]
-      },
-      "id": "nc75472611"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.5,
-        "place": "285 km ESE of Attu Station, Alaska",
-        "time": 1796177729307,
-        "updated": 1796179028040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueye",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueye.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 312,
-        "net": "us",
-        "code": "6000ueye",
-        "ids": ",us6000ueye,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 35,
-        "dmin": 1.226,
-        "rms": 0.96,
-        "gap": 211,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.5 - 285 km ESE of Attu Station, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          176.7419,
-          51.4991,
-          35
-        ]
-      },
-      "id": "us6000ueye"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.3,
-        "place": "52 km NNW of Aleneva, Alaska",
-        "time": 1796177618153,
-        "updated": 1796177734435,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuxugr",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xuxugr.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 81,
+        "sig": 56,
         "net": "ak",
-        "code": "a2026xuxugr",
-        "ids": ",aka2026xuxugr,",
+        "code": "a2026xxdfez",
+        "ids": ",aka2026xxdfez,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 30,
-        "dmin": 0.5,
-        "rms": 0.4,
-        "gap": 94,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.3 - 52 km NNW of Aleneva, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -153.234,
-          58.501,
-          65
-        ]
-      },
-      "id": "aka2026xuxugr"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.3,
-        "place": "72 km W of Salamatof, Alaska",
-        "time": 1796176617031,
-        "updated": 1796176875576,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuxfwg",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xuxfwg.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 81,
-        "net": "ak",
-        "code": "a2026xuxfwg",
-        "ids": ",aka2026xuxfwg,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 41,
-        "dmin": 0.1,
+        "nst": 31,
+        "dmin": 0.3,
         "rms": 0.6,
-        "gap": 93,
+        "gap": 75,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.3 - 72 km W of Salamatof, Alaska"
+        "title": "M 1.9 - 11 km NW of Point MacKenzie, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -152.644,
-          60.659,
-          136.7
+          -150.107,
+          61.443,
+          28.1
         ]
       },
-      "id": "aka2026xuxfwg"
+      "id": "aka2026xxdfez"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.5,
-        "place": "28 km WNW of Petersville, Alaska",
-        "time": 1796176322139,
-        "updated": 1796176494884,
+        "mag": 2.08,
+        "place": "11 km NW of Pinnacles, CA",
+        "time": 1796280734260,
+        "updated": 1796280965620,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuxbnu",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xuxbnu.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473066",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75473066.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 96,
+        "sig": 67,
+        "net": "nc",
+        "code": "75473066",
+        "ids": ",nc75473066,",
+        "sources": ",nc,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
+        "nst": 37,
+        "dmin": 0.04933,
+        "rms": 0.24,
+        "gap": 43,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.1 - 11 km NW of Pinnacles, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.232833862305,
+          36.6030006408691,
+          5.42999982833862
+        ]
+      },
+      "id": "nc75473066"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.1,
+        "place": "30 km WNW of Ester, Alaska",
+        "time": 1796280062267,
+        "updated": 1796280121103,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxcsro",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xxcsro.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 19,
         "net": "ak",
-        "code": "a2026xuxbnu",
-        "ids": ",aka2026xuxbnu,",
+        "code": "a2026xxcsro",
+        "ids": ",aka2026xxcsro,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 48,
+        "nst": 7,
         "dmin": 0.2,
         "rms": 0.7,
-        "gap": 78,
+        "gap": 120,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.5 - 28 km WNW of Petersville, Alaska"
+        "title": "M 1.1 - 30 km WNW of Ester, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.297,
-          62.559,
-          91.2
+          -148.637,
+          64.916,
+          8.5
         ]
       },
-      "id": "aka2026xuxbnu"
+      "id": "aka2026xxcsro"
     }
   ],
   "bbox": [
-    -153.234,
-    33.88117,
-    1.5,
-    176.7419,
-    62.559,
-    136.7
+    -156.16282653809,
+    19.270666122436,
+    5.4299998283386,
+    -121.23266601562,
+    64.916,
+    29.159999847412
   ]
 }
