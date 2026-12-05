@@ -1,221 +1,461 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796396257000,
+    "generated": 1796485389000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 5
+    "count": 11
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.77,
-        "place": "40 km ENE of Olancha, CA",
-        "time": 1796395372230,
-        "updated": 1796395586082,
+        "mag": 1.6,
+        "place": "19 km SW of Ester, Alaska",
+        "time": 1796485009224,
+        "updated": 1796485104791,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585288",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41585288.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybmqjo",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybmqjo.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 48,
-        "net": "ci",
-        "code": "41585288",
-        "ids": ",ci41585288,nn00927826,",
-        "sources": ",ci,nn,",
-        "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 25,
-        "dmin": 0.1708,
-        "rms": 0.18,
-        "gap": 57,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.8 - 40 km ENE of Olancha, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.6215,
-          36.46183,
-          0.61
-        ]
-      },
-      "id": "ci41585288"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.58,
-        "place": "8 km W of Cobb, CA",
-        "time": 1796394364400,
-        "updated": 1796394463339,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473611",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75473611.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 5,
-        "net": "nc",
-        "code": "75473611",
-        "ids": ",nc75473611,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 9,
-        "dmin": 0.01861,
-        "rms": 0.02,
-        "gap": 130,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 0.6 - 8 km W of Cobb, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.81600189209,
-          38.8343315124512,
-          2.03999996185303
-        ]
-      },
-      "id": "nc75473611"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.9,
-        "place": "69 km WNW of Tyonek, Alaska",
-        "time": 1796394022017,
-        "updated": 1796394154511,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzobne",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xzobne.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 12,
+        "sig": 39,
         "net": "ak",
-        "code": "a2026xzobne",
-        "ids": ",aka2026xzobne,",
+        "code": "a2026ybmqjo",
+        "ids": ",aka2026ybmqjo,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 15,
-        "dmin": 0,
-        "rms": 0.6,
-        "gap": 116,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 0.9 - 69 km WNW of Tyonek, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -152.349,
-          61.291,
-          5
-        ]
-      },
-      "id": "aka2026xzobne"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.7,
-        "place": "21 km NW of Fishhook, Alaska",
-        "time": 1796393042034,
-        "updated": 1796393287500,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xznniu",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xznniu.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 44,
-        "net": "ak",
-        "code": "a2026xznniu",
-        "ids": ",aka2026xznniu,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 13,
+        "nst": 8,
         "dmin": 0.3,
-        "rms": 0.6,
+        "rms": 0.7,
+        "gap": 158,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.6 - 19 km SW of Ester, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.332,
+          64.734,
+          9.3
+        ]
+      },
+      "id": "aka2026ybmqjo"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.9,
+        "place": "66 km NNE of Petersville, Alaska",
+        "time": 1796484691201,
+        "updated": 1796484805023,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybmlmp",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybmlmp.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 56,
+        "net": "ak",
+        "code": "a2026ybmlmp",
+        "ids": ",aka2026ybmlmp,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 35,
+        "dmin": 0.6,
+        "rms": 0.5,
+        "gap": 51,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.9 - 66 km NNE of Petersville, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.428,
+          63.071,
+          106.1
+        ]
+      },
+      "id": "aka2026ybmlmp"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.9,
+        "place": "91 km ESE of McCarthy, Alaska",
+        "time": 1796484577868,
+        "updated": 1796484654712,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybmkdo",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybmkdo.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 56,
+        "net": "ak",
+        "code": "a2026ybmkdo",
+        "ids": ",aka2026ybmkdo,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 11,
+        "dmin": 0.4,
+        "rms": 0.9,
+        "gap": 126,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.9 - 91 km ESE of McCarthy, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -141.288,
+          61.205,
+          39.9
+        ]
+      },
+      "id": "aka2026ybmkdo"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.2,
+        "place": "62 km NW of Beluga, Alaska",
+        "time": 1796484194821,
+        "updated": 1796484394038,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybmepw",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybmepw.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 22,
+        "net": "ak",
+        "code": "a2026ybmepw",
+        "ids": ",aka2026ybmepw,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 14,
+        "dmin": 0.1,
+        "rms": 0.3,
         "gap": 134,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.7 - 21 km NW of Fishhook, Alaska"
+        "title": "M 1.2 - 62 km NW of Beluga, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -149.516,
-          61.885,
-          49.1
+          -151.986,
+          61.495,
+          12.6
         ]
       },
-      "id": "aka2026xznniu"
+      "id": "aka2026ybmepw"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.68,
-        "place": "15 km S of Ponce, Puerto Rico",
-        "time": 1796392873280,
-        "updated": 1796396009440,
+        "mag": 2,
+        "place": "92 km ESE of McCarthy, Alaska",
+        "time": 1796484101657,
+        "updated": 1796484174898,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540803",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71540803.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybmdgm",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybmdgm.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
-        "status": "reviewed",
+        "status": "automatic",
         "tsunami": 0,
-        "sig": 110,
-        "net": "pr",
-        "code": "71540803",
-        "ids": ",pr71540803,",
-        "sources": ",pr,",
+        "sig": 62,
+        "net": "ak",
+        "code": "a2026ybmdgm",
+        "ids": ",aka2026ybmdgm,",
+        "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 29,
-        "dmin": 0.1129,
-        "rms": 0.15,
-        "gap": 200,
-        "magType": "md",
+        "nst": 15,
+        "dmin": 0.6,
+        "rms": 0.6,
+        "gap": 102,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.7 - 15 km S of Ponce, Puerto Rico"
+        "title": "M 2.0 - 92 km ESE of McCarthy, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -66.6446666666667,
-          17.8753333333333,
-          11.14
+          -141.249,
+          61.226,
+          5
         ]
       },
-      "id": "pr71540803"
+      "id": "aka2026ybmdgm"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 3.27,
+        "place": "9 km WSW of Manhattan Beach, CA",
+        "time": 1796483779880,
+        "updated": 1796485091627,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585784",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41585784.geojson",
+        "felt": 328,
+        "cdi": 2.8,
+        "mmi": 2.975,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 256,
+        "net": "ci",
+        "code": "41585784",
+        "ids": ",ci41585784,",
+        "sources": ",ci,",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,shakemap,",
+        "nst": 124,
+        "dmin": 0.1167,
+        "rms": 0.280000001,
+        "gap": 64,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 3.3 - 9 km WSW of Manhattan Beach, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4995,
+          33.84367,
+          10.34
+        ]
+      },
+      "id": "ci41585784"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.9,
+        "place": "91 km ESE of McCarthy, Alaska",
+        "time": 1796483499892,
+        "updated": 1796483574132,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybluoh",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybluoh.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 56,
+        "net": "ak",
+        "code": "a2026ybluoh",
+        "ids": ",aka2026ybluoh,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 17,
+        "dmin": 0.4,
+        "rms": 0.6,
+        "gap": 88,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.9 - 91 km ESE of McCarthy, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -141.264,
+          61.238,
+          5
+        ]
+      },
+      "id": "aka2026ybluoh"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.4,
+        "place": "61 km ENE of Pedro Bay, Alaska",
+        "time": 1796483410221,
+        "updated": 1796483578737,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybltgv",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybltgv.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 2,
+        "net": "ak",
+        "code": "a2026ybltgv",
+        "ids": ",aka2026ybltgv,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 5,
+        "dmin": 0,
+        "rms": 0.3,
+        "gap": 179,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.4 - 61 km ENE of Pedro Bay, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.125,
+          60.04,
+          5
+        ]
+      },
+      "id": "aka2026ybltgv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.37,
+        "place": "33 km SSW of Round Valley, CA",
+        "time": 1796482416810,
+        "updated": 1796482513791,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473966",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75473966.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 86,
+        "net": "nc",
+        "code": "75473966",
+        "ids": ",nc75473966,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 7,
+        "dmin": 0.2567,
+        "rms": 0.14,
+        "gap": 155,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.4 - 33 km SSW of Round Valley, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.788330078125,
+          37.1629981994629,
+          29.2800006866455
+        ]
+      },
+      "id": "nc75473966"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.16,
+        "place": "3 km NW of Pāhala, Hawaii",
+        "time": 1796482388800,
+        "updated": 1796482602560,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080582",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75080582.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 72,
+        "net": "hv",
+        "code": "75080582",
+        "ids": ",hv75080582,",
+        "sources": ",hv,",
+        "types": ",origin,phase-data,",
+        "nst": 38,
+        "dmin": 0.02437,
+        "rms": 0.159999996,
+        "gap": 105,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.2 - 3 km NW of Pāhala, Hawaii"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.501495361328,
+          19.2240009307861,
+          32.5
+        ]
+      },
+      "id": "hv75080582"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.3,
+        "place": "16 km NW of Glacier View, Alaska",
+        "time": 1796482119408,
+        "updated": 1796482204551,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yblapp",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yblapp.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 26,
+        "net": "ak",
+        "code": "a2026yblapp",
+        "ids": ",aka2026yblapp,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 7,
+        "dmin": 0.1,
+        "rms": 1,
+        "gap": 112,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.3 - 16 km NW of Glacier View, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -147.891,
+          61.911,
+          56.6
+        ]
+      },
+      "id": "aka2026yblapp"
     }
   ],
   "bbox": [
-    -152.349,
-    17.875333333333,
-    0.61,
-    -66.644666666667,
-    61.885,
-    49.1
+    -155.50149536133,
+    19.224000930786,
+    5,
+    -118.4995,
+    64.734,
+    106.1
   ]
 }
