@@ -1,424 +1,224 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796485389000,
+    "generated": 1796571890000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 11
+    "count": 14
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.6,
-        "place": "19 km SW of Ester, Alaska",
-        "time": 1796485009224,
-        "updated": 1796485104791,
+        "mag": 0.5,
+        "place": "63 km WNW of Beluga, Alaska",
+        "time": 1796571599940,
+        "updated": 1796571774727,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybmqjo",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybmqjo.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yditrf",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yditrf.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 39,
+        "sig": 4,
         "net": "ak",
-        "code": "a2026ybmqjo",
-        "ids": ",aka2026ybmqjo,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.3,
-        "rms": 0.7,
-        "gap": 158,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.6 - 19 km SW of Ester, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -148.332,
-          64.734,
-          9.3
-        ]
-      },
-      "id": "aka2026ybmqjo"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.9,
-        "place": "66 km NNE of Petersville, Alaska",
-        "time": 1796484691201,
-        "updated": 1796484805023,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybmlmp",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybmlmp.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 56,
-        "net": "ak",
-        "code": "a2026ybmlmp",
-        "ids": ",aka2026ybmlmp,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 35,
-        "dmin": 0.6,
-        "rms": 0.5,
-        "gap": 51,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.9 - 66 km NNE of Petersville, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -150.428,
-          63.071,
-          106.1
-        ]
-      },
-      "id": "aka2026ybmlmp"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.9,
-        "place": "91 km ESE of McCarthy, Alaska",
-        "time": 1796484577868,
-        "updated": 1796484654712,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybmkdo",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybmkdo.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 56,
-        "net": "ak",
-        "code": "a2026ybmkdo",
-        "ids": ",aka2026ybmkdo,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 11,
-        "dmin": 0.4,
-        "rms": 0.9,
-        "gap": 126,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.9 - 91 km ESE of McCarthy, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -141.288,
-          61.205,
-          39.9
-        ]
-      },
-      "id": "aka2026ybmkdo"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.2,
-        "place": "62 km NW of Beluga, Alaska",
-        "time": 1796484194821,
-        "updated": 1796484394038,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybmepw",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybmepw.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 22,
-        "net": "ak",
-        "code": "a2026ybmepw",
-        "ids": ",aka2026ybmepw,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 14,
-        "dmin": 0.1,
-        "rms": 0.3,
-        "gap": 134,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.2 - 62 km NW of Beluga, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -151.986,
-          61.495,
-          12.6
-        ]
-      },
-      "id": "aka2026ybmepw"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2,
-        "place": "92 km ESE of McCarthy, Alaska",
-        "time": 1796484101657,
-        "updated": 1796484174898,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybmdgm",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybmdgm.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 62,
-        "net": "ak",
-        "code": "a2026ybmdgm",
-        "ids": ",aka2026ybmdgm,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 15,
-        "dmin": 0.6,
-        "rms": 0.6,
-        "gap": 102,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.0 - 92 km ESE of McCarthy, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -141.249,
-          61.226,
-          5
-        ]
-      },
-      "id": "aka2026ybmdgm"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.27,
-        "place": "9 km WSW of Manhattan Beach, CA",
-        "time": 1796483779880,
-        "updated": 1796485091627,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585784",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41585784.geojson",
-        "felt": 328,
-        "cdi": 2.8,
-        "mmi": 2.975,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 256,
-        "net": "ci",
-        "code": "41585784",
-        "ids": ",ci41585784,",
-        "sources": ",ci,",
-        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,shakemap,",
-        "nst": 124,
-        "dmin": 0.1167,
-        "rms": 0.280000001,
-        "gap": 64,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.3 - 9 km WSW of Manhattan Beach, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.4995,
-          33.84367,
-          10.34
-        ]
-      },
-      "id": "ci41585784"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.9,
-        "place": "91 km ESE of McCarthy, Alaska",
-        "time": 1796483499892,
-        "updated": 1796483574132,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybluoh",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybluoh.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 56,
-        "net": "ak",
-        "code": "a2026ybluoh",
-        "ids": ",aka2026ybluoh,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 17,
-        "dmin": 0.4,
-        "rms": 0.6,
-        "gap": 88,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.9 - 91 km ESE of McCarthy, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -141.264,
-          61.238,
-          5
-        ]
-      },
-      "id": "aka2026ybluoh"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.4,
-        "place": "61 km ENE of Pedro Bay, Alaska",
-        "time": 1796483410221,
-        "updated": 1796483578737,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybltgv",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybltgv.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 2,
-        "net": "ak",
-        "code": "a2026ybltgv",
-        "ids": ",aka2026ybltgv,",
+        "code": "a2026yditrf",
+        "ids": ",aka2026yditrf,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
         "nst": 5,
-        "dmin": 0,
-        "rms": 0.3,
-        "gap": 179,
+        "dmin": 0.1,
+        "rms": 0.4,
+        "gap": 199,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 0.4 - 61 km ENE of Pedro Bay, Alaska"
+        "title": "M 0.5 - 63 km WNW of Beluga, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -153.125,
-          60.04,
-          5
+          -152.204,
+          61.324,
+          4.7
         ]
       },
-      "id": "aka2026ybltgv"
+      "id": "aka2026yditrf"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.37,
-        "place": "33 km SSW of Round Valley, CA",
-        "time": 1796482416810,
-        "updated": 1796482513791,
+        "mag": 1.03,
+        "place": "3 km S of Cobb, CA",
+        "time": 1796571506380,
+        "updated": 1796571605497,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473966",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75473966.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474481",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474481.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 86,
+        "sig": 16,
         "net": "nc",
-        "code": "75473966",
-        "ids": ",nc75473966,",
+        "code": "75474481",
+        "ids": ",nc75474481,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 7,
-        "dmin": 0.2567,
-        "rms": 0.14,
-        "gap": 155,
+        "nst": 9,
+        "dmin": 0.01669,
+        "rms": 0.02,
+        "gap": 107,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 2.4 - 33 km SSW of Round Valley, CA"
+        "title": "M 1.0 - 3 km S of Cobb, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.788330078125,
-          37.1629981994629,
-          29.2800006866455
+          -122.723999023438,
+          38.7966651916504,
+          1.98000001907349
         ]
       },
-      "id": "nc75473966"
+      "id": "nc75474481"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.16,
-        "place": "3 km NW of Pāhala, Hawaii",
-        "time": 1796482388800,
-        "updated": 1796482602560,
+        "mag": 1.39,
+        "place": "6 km SW of Wrightwood, CA",
+        "time": 1796571407340,
+        "updated": 1796571608758,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080582",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75080582.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586368",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41586368.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 72,
-        "net": "hv",
-        "code": "75080582",
-        "ids": ",hv75080582,",
-        "sources": ",hv,",
-        "types": ",origin,phase-data,",
-        "nst": 38,
-        "dmin": 0.02437,
-        "rms": 0.159999996,
-        "gap": 105,
-        "magType": "md",
+        "sig": 30,
+        "net": "ci",
+        "code": "41586368",
+        "ids": ",ci41586368,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 61,
+        "dmin": 0.05724,
+        "rms": 0.19,
+        "gap": 36,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.2 - 3 km NW of Pāhala, Hawaii"
+        "title": "M 1.4 - 6 km SW of Wrightwood, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -155.501495361328,
-          19.2240009307861,
-          32.5
+          -117.6765,
+          34.32467,
+          5.56
         ]
       },
-      "id": "hv75080582"
+      "id": "ci41586368"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.3,
-        "place": "16 km NW of Glacier View, Alaska",
-        "time": 1796482119408,
-        "updated": 1796482204551,
+        "mag": 0.78,
+        "place": "3 km E of The Geysers, CA",
+        "time": 1796571046120,
+        "updated": 1796571145021,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yblapp",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yblapp.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474476",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474476.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 9,
+        "net": "nc",
+        "code": "75474476",
+        "ids": ",nc75474476,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 10,
+        "dmin": 0.01033,
+        "rms": 0.05,
+        "gap": 96,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.8 - 3 km E of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.724166870117,
+          38.7799987792969,
+          2.66000008583069
+        ]
+      },
+      "id": "nc75474476"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.7,
+        "place": "8 km E of Pāhala, Hawaii",
+        "time": 1796571000150,
+        "updated": 1796571208640,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75081342",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75081342.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 44,
+        "net": "hv",
+        "code": "75081342",
+        "ids": ",hv75081342,",
+        "sources": ",hv,",
+        "types": ",origin,phase-data,",
+        "nst": 16,
+        "dmin": 0.04759,
+        "rms": 0.109999999,
+        "gap": 206,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.7 - 8 km E of Pāhala, Hawaii"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.397171020508,
+          19.1896667480469,
+          36.0800018310547
+        ]
+      },
+      "id": "hv75081342"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.29,
+        "place": "3 km WNW of Anderson Springs, CA",
+        "time": 1796570964180,
+        "updated": 1796571060345,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474471",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474471.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -426,36 +226,356 @@
         "status": "automatic",
         "tsunami": 0,
         "sig": 26,
-        "net": "ak",
-        "code": "a2026yblapp",
-        "ids": ",aka2026yblapp,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 7,
-        "dmin": 0.1,
-        "rms": 1,
-        "gap": 112,
-        "magType": "ml",
+        "net": "nc",
+        "code": "75474471",
+        "ids": ",nc75474471,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 13,
+        "dmin": 0.01131,
+        "rms": 0.02,
+        "gap": 77,
+        "magType": "md",
         "type": "earthquake",
-        "title": "M 1.3 - 16 km NW of Glacier View, Alaska"
+        "title": "M 1.3 - 3 km WNW of Anderson Springs, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -147.891,
-          61.911,
-          56.6
+          -122.72233581543,
+          38.7820014953613,
+          1.55999994277954
         ]
       },
-      "id": "aka2026yblapp"
+      "id": "nc75474471"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.25,
+        "place": "8 km NE of Kettleman City, CA",
+        "time": 1796570688120,
+        "updated": 1796571445201,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474461",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474461.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 78,
+        "net": "nc",
+        "code": "75474461",
+        "ids": ",nc75474461,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 21,
+        "dmin": 0.2023,
+        "rms": 0.24,
+        "gap": 105,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.3 - 8 km NE of Kettleman City, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.89966583252,
+          36.0595016479492,
+          13.8299999237061
+        ]
+      },
+      "id": "nc75474461"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.43,
+        "place": "2 km W of Anderson Springs, CA",
+        "time": 1796570641780,
+        "updated": 1796570739987,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474446",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474446.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 31,
+        "net": "nc",
+        "code": "75474446",
+        "ids": ",nc75474446,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 13,
+        "dmin": 0.01303,
+        "rms": 0.08,
+        "gap": 93,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.4 - 2 km W of Anderson Springs, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.717163085938,
+          38.7731666564941,
+          4.34999990463257
+        ]
+      },
+      "id": "nc75474446"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.6,
+        "place": "3 km WNW of Anderson Springs, CA",
+        "time": 1796570626310,
+        "updated": 1796570725080,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474441",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474441.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 6,
+        "net": "nc",
+        "code": "75474441",
+        "ids": ",nc75474441,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 6,
+        "dmin": 0.01071,
+        "rms": 0.01,
+        "gap": 193,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.6 - 3 km WNW of Anderson Springs, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.723663330078,
+          38.7799987792969,
+          1.62000000476837
+        ]
+      },
+      "id": "nc75474441"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.11,
+        "place": "2 km NNW of Anderson Springs, CA",
+        "time": 1796570604720,
+        "updated": 1796571444201,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474436",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474436.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 68,
+        "net": "nc",
+        "code": "75474436",
+        "ids": ",nc75474436,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 9,
+        "dmin": 0.03226,
+        "rms": 0.03,
+        "gap": 174,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.1 - 2 km NNW of Anderson Springs, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.703002929688,
+          38.7890014648438,
+          1.44000005722046
+        ]
+      },
+      "id": "nc75474436"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.3,
+        "place": "3 km ENE of The Geysers, CA",
+        "time": 1796570601880,
+        "updated": 1796571141170,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474431",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474431.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 81,
+        "net": "nc",
+        "code": "75474431",
+        "ids": ",nc75474431,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 8,
+        "dmin": 0.008992,
+        "rms": 0.04,
+        "gap": 134,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.3 - 3 km ENE of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.72533416748,
+          38.7845001220703,
+          -0.230000004172325
+        ]
+      },
+      "id": "nc75474431"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.07,
+        "place": "3 km WNW of Anderson Springs, CA",
+        "time": 1796570583410,
+        "updated": 1796570750229,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474451",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474451.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 18,
+        "net": "nc",
+        "code": "75474451",
+        "ids": ",nc75474451,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 9,
+        "dmin": 0.01038,
+        "rms": 0.01,
+        "gap": 80,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.1 - 3 km WNW of Anderson Springs, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.723663330078,
+          38.7813339233398,
+          1.74000000953674
+        ]
+      },
+      "id": "nc75474451"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.29,
+        "place": "3 km E of The Geysers, CA",
+        "time": 1796570428940,
+        "updated": 1796570525032,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474421",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474421.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 26,
+        "net": "nc",
+        "code": "75474421",
+        "ids": ",nc75474421,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 16,
+        "dmin": 0.01012,
+        "rms": 0.04,
+        "gap": 81,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.3 - 3 km E of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.723831176758,
+          38.7823333740234,
+          1.60000002384186
+        ]
+      },
+      "id": "nc75474421"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.74,
+        "place": "7 km NW of The Geysers, CA",
+        "time": 1796569285070,
+        "updated": 1796569380258,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474416",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474416.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 8,
+        "net": "nc",
+        "code": "75474416",
+        "ids": ",nc75474416,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 8,
+        "dmin": 0.01659,
+        "rms": 0.02,
+        "gap": 157,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.7 - 7 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.802833557129,
+          38.8235015869141,
+          2.95000004768372
+        ]
+      },
+      "id": "nc75474416"
     }
   ],
   "bbox": [
-    -155.50149536133,
-    19.224000930786,
-    5,
-    -118.4995,
-    64.734,
-    106.1
+    -155.39717102051,
+    19.189666748047,
+    -0.23000000417232,
+    -117.6765,
+    61.324,
+    36.080001831055
   ]
 }
