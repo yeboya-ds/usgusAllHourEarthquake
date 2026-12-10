@@ -1,64 +1,24 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796850819000,
+    "generated": 1796943440000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 3
+    "count": 12
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.95,
-        "place": "4 km WSW of Colma, CA",
-        "time": 1796850494270,
-        "updated": 1796850592631,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476036",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75476036.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 58,
-        "net": "nc",
-        "code": "75476036",
-        "ids": ",nc75476036,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 9,
-        "dmin": 0.02728,
-        "rms": 0.04,
-        "gap": 159,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 2.0 - 4 km WSW of Colma, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.494667053223,
-          37.6595001220703,
-          8.89999961853027
-        ]
-      },
-      "id": "nc75476036"
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "mag": 1.8,
-        "place": "5 km WSW of Point Possession, Alaska",
-        "time": 1796848510960,
-        "updated": 1796848580146,
+        "place": "77 km WSW of Karluk, Alaska",
+        "time": 1796943267661,
+        "updated": 1796943333963,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yjgqjl",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yjgqjl.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylhirh",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ylhirh.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -67,38 +27,318 @@
         "tsunami": 0,
         "sig": 50,
         "net": "ak",
-        "code": "a2026yjgqjl",
-        "ids": ",aka2026yjgqjl,",
+        "code": "a2026ylhirh",
+        "ids": ",aka2026ylhirh,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 27,
+        "nst": 8,
         "dmin": 0.5,
-        "rms": 0.5,
-        "gap": 75,
+        "rms": 0.2,
+        "gap": 285,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.8 - 5 km WSW of Point Possession, Alaska"
+        "title": "M 1.8 - 77 km WSW of Karluk, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -150.785,
-          60.902,
-          54.2
+          -155.673,
+          57.33,
+          76.7
         ]
       },
-      "id": "aka2026yjgqjl"
+      "id": "aka2026ylhirh"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.12,
-        "place": "8 km NNW of Julian, CA",
-        "time": 1796847369680,
-        "updated": 1796847576103,
+        "mag": 1.31,
+        "place": "8 km NW of The Geysers, CA",
+        "time": 1796943249170,
+        "updated": 1796943344510,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587840",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41587840.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476591",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75476591.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 26,
+        "net": "nc",
+        "code": "75476591",
+        "ids": ",nc75476591,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 26,
+        "dmin": 0.0121,
+        "rms": 0.05,
+        "gap": 49,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.3 - 8 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.817169189453,
+          38.8341674804688,
+          1.78999996185303
+        ]
+      },
+      "id": "nc75476591"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.82,
+        "place": "13 km SSW of Lucerne Valley, CA",
+        "time": 1796942719420,
+        "updated": 1796943385020,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41588584",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41588584.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 51,
+        "net": "ci",
+        "code": "41588584",
+        "ids": ",ci41588584,",
+        "sources": ",ci,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 75,
+        "dmin": 0.08354,
+        "rms": 0.15,
+        "gap": 36,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.8 - 13 km SSW of Lucerne Valley, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.026,
+          34.33883,
+          5.45
+        ]
+      },
+      "id": "ci41588584"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.75,
+        "place": "11 km WNW of Cobb, CA",
+        "time": 1796942421410,
+        "updated": 1796942518122,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476581",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75476581.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 9,
+        "net": "nc",
+        "code": "75476581",
+        "ids": ",nc75476581,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 18,
+        "dmin": 0.01387,
+        "rms": 0.02,
+        "gap": 110,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.8 - 11 km WNW of Cobb, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.84700012207,
+          38.8491668701172,
+          1.50999999046326
+        ]
+      },
+      "id": "nc75476581"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.86,
+        "place": "7 km NNE of Ridgemark, CA",
+        "time": 1796942350620,
+        "updated": 1796942513473,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476576",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75476576.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 53,
+        "net": "nc",
+        "code": "75476576",
+        "ids": ",nc75476576,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 27,
+        "dmin": 0.04513,
+        "rms": 0.07,
+        "gap": 72,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.9 - 7 km NNE of Ridgemark, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.325996398926,
+          36.8626670837402,
+          7.17999982833862
+        ]
+      },
+      "id": "nc75476576"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.31,
+        "place": "8 km NW of The Geysers, CA",
+        "time": 1796942232730,
+        "updated": 1796942328493,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476571",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75476571.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 1,
+        "net": "nc",
+        "code": "75476571",
+        "ids": ",nc75476571,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 9,
+        "dmin": 0.009278,
+        "rms": 0.04,
+        "gap": 107,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.3 - 8 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.825668334961,
+          38.8288345336914,
+          4.96999979019165
+        ]
+      },
+      "id": "nc75476571"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.24,
+        "place": "56 km S of Kingston, Nevada",
+        "time": 1796941431091,
+        "updated": 1796943412430,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928091",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nn00928091.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 24,
+        "net": "nn",
+        "code": "00928091",
+        "ids": ",nn00928091,",
+        "sources": ",nn,",
+        "types": ",origin,phase-data,",
+        "nst": 7,
+        "dmin": 0.472,
+        "rms": 0.4958,
+        "gap": 186,
+        "magType": "ml",
+        "type": "explosion",
+        "title": "M 1.2 Explosion - 56 km S of Kingston, Nevada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.072,
+          38.7047,
+          0
+        ]
+      },
+      "id": "nn00928091"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.9,
+        "place": "98 km N of Karluk, Alaska",
+        "time": 1796941007529,
+        "updated": 1796941184092,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylgcag",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ylgcag.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 12,
+        "net": "ak",
+        "code": "a2026ylgcag",
+        "ids": ",aka2026ylgcag,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 7,
+        "dmin": 0.1,
+        "rms": 0.1,
+        "gap": 168,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.9 - 98 km N of Karluk, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154.677,
+          58.449,
+          5
+        ]
+      },
+      "id": "aka2026ylgcag"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.1,
+        "place": "52 km NW of Tatitlek, Alaska",
+        "time": 1796940854930,
+        "updated": 1796940922490,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylfzux",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ylfzux.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -106,36 +346,156 @@
         "status": "automatic",
         "tsunami": 0,
         "sig": 19,
-        "net": "ci",
-        "code": "41587840",
-        "ids": ",ci41587840,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 46,
-        "dmin": 0.0552,
-        "rms": 0.19,
-        "gap": 33,
+        "net": "ak",
+        "code": "a2026ylfzux",
+        "ids": ",aka2026ylfzux,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 6,
+        "dmin": 0.3,
+        "rms": 0.4,
+        "gap": 119,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.1 - 8 km NNW of Julian, CA"
+        "title": "M 1.1 - 52 km NW of Tatitlek, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.63683,
-          33.1445,
-          14.69
+          -147.448,
+          61.15,
+          5
         ]
       },
-      "id": "ci41587840"
+      "id": "aka2026ylfzux"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.23,
+        "place": "12 km SW of Middletown, CA",
+        "time": 1796940424170,
+        "updated": 1796940519160,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476551",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75476551.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 23,
+        "net": "nc",
+        "code": "75476551",
+        "ids": ",nc75476551,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 12,
+        "dmin": 0.06381,
+        "rms": 0.04,
+        "gap": 128,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.2 - 12 km SW of Middletown, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.695167541504,
+          38.6651649475098,
+          5.69000005722046
+        ]
+      },
+      "id": "nc75476551"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.1,
+        "place": "40 km W of Port Lions, Alaska",
+        "time": 1796940054091,
+        "updated": 1796940124284,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylfoip",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ylfoip.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 68,
+        "net": "ak",
+        "code": "a2026ylfoip",
+        "ids": ",aka2026ylfoip,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 28,
+        "dmin": 0.5,
+        "rms": 0.6,
+        "gap": 166,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.1 - 40 km W of Port Lions, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.571,
+          57.853,
+          31.6
+        ]
+      },
+      "id": "aka2026ylfoip"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.14,
+        "place": "21 km N of Ridgecrest, CA",
+        "time": 1796940020540,
+        "updated": 1796940228839,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41588552",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41588552.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 20,
+        "net": "ci",
+        "code": "41588552",
+        "ids": ",ci41588552,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 28,
+        "dmin": 0.1003,
+        "rms": 0.16,
+        "gap": 52,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.1 - 21 km N of Ridgecrest, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.6415,
+          35.80917,
+          8.2
+        ]
+      },
+      "id": "ci41588552"
     }
   ],
   "bbox": [
-    -150.785,
-    33.1445,
-    8.8999996185303,
-    -116.63683,
-    60.902,
-    54.2
+    -155.673,
+    34.33883,
+    0,
+    -117.026,
+    61.15,
+    76.7
   ]
 }
