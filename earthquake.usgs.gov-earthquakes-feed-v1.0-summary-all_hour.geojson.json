@@ -1,144 +1,24 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797299967000,
+    "generated": 1797387873000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 5
+    "count": 1
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 3.3,
-        "place": "90 km NNW of Aleneva, Alaska",
-        "time": 1797299385294,
-        "updated": 1797299645056,
+        "mag": 0.62,
+        "place": "10 km NNW of Parkfield, CA",
+        "time": 1797385787200,
+        "updated": 1797385883987,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysxgzx",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ysxgzx.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 168,
-        "net": "ak",
-        "code": "a2026ysxgzx",
-        "ids": ",aka2026ysxgzx,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 155,
-        "dmin": 0.1,
-        "rms": 1,
-        "gap": 46,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.3 - 90 km NNW of Aleneva, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -153.57,
-          58.795,
-          82.6
-        ]
-      },
-      "id": "aka2026ysxgzx"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.61,
-        "place": "5 km NNW of The Geysers, CA",
-        "time": 1797299074900,
-        "updated": 1797299172012,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478376",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75478376.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 40,
-        "net": "nc",
-        "code": "75478376",
-        "ids": ",nc75478376,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 21,
-        "dmin": 0.005529,
-        "rms": 0.03,
-        "gap": 58,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 1.6 - 5 km NNW of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.787666320801,
-          38.8141670227051,
-          1.44000005722046
-        ]
-      },
-      "id": "nc75478376"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.04,
-        "place": "18 km W of Volcano, Hawaii",
-        "time": 1797298509300,
-        "updated": 1797298713120,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084837",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75084837.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 64,
-        "net": "hv",
-        "code": "75084837",
-        "ids": ",hv75084837,",
-        "sources": ",hv,",
-        "types": ",origin,phase-data,",
-        "nst": 34,
-        "dmin": 0.06736,
-        "rms": 0.129999995,
-        "gap": 37,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 2.0 - 18 km W of Volcano, Hawaii"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -155.406829833984,
-          19.4200000762939,
-          4.82999992370605
-        ]
-      },
-      "id": "hv75084837"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.64,
-        "place": "10 km NW of The Geysers, CA",
-        "time": 1797297342240,
-        "updated": 1797297436417,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478371",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75478371.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478856",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75478856.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -147,75 +27,27 @@
         "tsunami": 0,
         "sig": 6,
         "net": "nc",
-        "code": "75478371",
-        "ids": ",nc75478371,",
+        "code": "75478856",
+        "ids": ",nc75478856,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 10,
-        "dmin": 0.001568,
-        "rms": 0.01,
-        "gap": 105,
+        "nst": 8,
+        "dmin": 0.04198,
+        "rms": 0.05,
+        "gap": 222,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 0.6 - 10 km NW of The Geysers, CA"
+        "title": "M 0.6 - 10 km NNW of Parkfield, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.836334228516,
-          38.8371658325195,
-          1.62000000476837
+          -120.462997436523,
+          35.988166809082,
+          7.07000017166138
         ]
       },
-      "id": "nc75478371"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.31,
-        "place": "7 km W of Holtville, CA",
-        "time": 1797297265370,
-        "updated": 1797297392142,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590280",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41590280.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 26,
-        "net": "ci",
-        "code": "41590280",
-        "ids": ",ci41590280,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 9,
-        "dmin": 0.01163,
-        "rms": 0.219999999,
-        "gap": 113,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.3 - 7 km W of Holtville, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -115.4585,
-          32.8115,
-          6.61
-        ]
-      },
-      "id": "ci41590280"
+      "id": "nc75478856"
     }
-  ],
-  "bbox": [
-    -155.40682983398,
-    19.420000076294,
-    1.4400000572205,
-    -115.4585,
-    58.795,
-    82.6
   ]
 }
