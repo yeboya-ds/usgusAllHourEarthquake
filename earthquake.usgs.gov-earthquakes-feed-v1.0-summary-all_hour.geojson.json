@@ -1,53 +1,261 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797387873000,
+    "generated": 1797441653000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 1
+    "count": 6
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 0.62,
-        "place": "10 km NNW of Parkfield, CA",
-        "time": 1797385787200,
-        "updated": 1797385883987,
+        "mag": 2.1,
+        "place": "3 km N of Big Lake, Alaska",
+        "time": 1797441534061,
+        "updated": 1797441640773,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478856",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75478856.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvyhdd",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yvyhdd.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 6,
-        "net": "nc",
-        "code": "75478856",
-        "ids": ",nc75478856,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.04198,
-        "rms": 0.05,
-        "gap": 222,
-        "magType": "md",
+        "sig": 68,
+        "net": "ak",
+        "code": "a2026yvyhdd",
+        "ids": ",aka2026yvyhdd,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 32,
+        "dmin": 0.4,
+        "rms": 0.7,
+        "gap": 56,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 0.6 - 10 km NNW of Parkfield, CA"
+        "title": "M 2.1 - 3 km N of Big Lake, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -120.462997436523,
-          35.988166809082,
-          7.07000017166138
+          -149.966,
+          61.55,
+          51
         ]
       },
-      "id": "nc75478856"
+      "id": "aka2026yvyhdd"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.5,
+        "place": "22 km W of Salamatof, Alaska",
+        "time": 1797440922747,
+        "updated": 1797441064668,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvxyib",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yvxyib.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 96,
+        "net": "ak",
+        "code": "a2026yvxyib",
+        "ids": ",aka2026yvxyib,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 57,
+        "dmin": 0.3,
+        "rms": 0.8,
+        "gap": 61,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.5 - 22 km W of Salamatof, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.736,
+          60.629,
+          72.7
+        ]
+      },
+      "id": "aka2026yvxyib"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.47,
+        "place": "3 km SW of Redlands, CA",
+        "time": 1797440703150,
+        "updated": 1797440827651,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590984",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41590984.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 33,
+        "net": "ci",
+        "code": "41590984",
+        "ids": ",ci41590984,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 24,
+        "dmin": 0.1121,
+        "rms": 0.140000001,
+        "gap": 86,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.5 - 3 km SW of Redlands, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.20583,
+          34.0385,
+          10.55
+        ]
+      },
+      "id": "ci41590984"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.87,
+        "place": "18 km NW of Cloverdale, CA",
+        "time": 1797440381510,
+        "updated": 1797440478767,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479101",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75479101.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 54,
+        "net": "nc",
+        "code": "75479101",
+        "ids": ",nc75479101,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 13,
+        "dmin": 0.04238,
+        "rms": 0.05,
+        "gap": 69,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.9 - 18 km NW of Cloverdale, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.138168334961,
+          38.9384994506836,
+          6.26000022888184
+        ]
+      },
+      "id": "nc75479101"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.99,
+        "place": "17 km ESE of Hawthorne, Nevada",
+        "time": 1797440187822,
+        "updated": 1797440326853,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928280",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nn00928280.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 61,
+        "net": "nn",
+        "code": "00928280",
+        "ids": ",nn00928280,",
+        "sources": ",nn,",
+        "types": ",origin,phase-data,",
+        "nst": 14,
+        "dmin": 0.172,
+        "rms": 0.1916,
+        "gap": 88,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.0 - 17 km ESE of Hawthorne, Nevada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.43,
+          38.4723,
+          4.1541
+        ]
+      },
+      "id": "nn00928280"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.55,
+        "place": "23 km NW of Parkfield, CA",
+        "time": 1797438478030,
+        "updated": 1797438573247,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479096",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75479096.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 37,
+        "net": "nc",
+        "code": "75479096",
+        "ids": ",nc75479096,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 7,
+        "dmin": 0.05174,
+        "rms": 0.25,
+        "gap": 181,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.6 - 23 km NW of Parkfield, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.632499694824,
+          36.0261650085449,
+          0.740000009536743
+        ]
+      },
+      "id": "nc75479096"
     }
+  ],
+  "bbox": [
+    -151.736,
+    34.0385,
+    0.74000000953674,
+    -117.20583,
+    61.55,
+    72.7
   ]
 }
