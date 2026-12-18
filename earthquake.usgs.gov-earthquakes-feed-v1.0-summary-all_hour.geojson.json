@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797513530000,
+    "generated": 1797598504000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
@@ -12,330 +12,330 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 3.4,
-        "place": "136 km SSE of Perryville, Alaska",
-        "time": 1797513375351,
-        "updated": 1797513452492,
+        "mag": 4.29,
+        "place": "9 km ESE of Lopez Point, CA",
+        "time": 1797598177390,
+        "updated": 1797598453929,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxmflk",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yxmflk.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75480136.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 178,
-        "net": "ak",
-        "code": "a2026yxmflk",
-        "ids": ",aka2026yxmflk,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 18,
-        "dmin": 1.4,
-        "rms": 0.4,
-        "gap": 227,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.4 - 136 km SSE of Perryville, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -158.254,
-          54.795,
-          5
-        ]
-      },
-      "id": "aka2026yxmflk"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.22,
-        "place": "14 km SSW of Santa Rosa Is., CA",
-        "time": 1797512956290,
-        "updated": 1797513178861,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591344",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41591344.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 76,
-        "net": "ci",
-        "code": "41591344",
-        "ids": ",ci41591344,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 16,
-        "dmin": 0.1609,
-        "rms": 0.22,
-        "gap": 263,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.2 - 14 km SSW of Santa Rosa Is., CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -120.1545,
-          33.83033,
-          9.43
-        ]
-      },
-      "id": "ci41591344"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.1,
-        "place": "27 km NE of Beluga, Alaska",
-        "time": 1797512687721,
-        "updated": 1797512763067,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxlvjl",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yxlvjl.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 68,
-        "net": "ak",
-        "code": "a2026yxlvjl",
-        "ids": ",aka2026yxlvjl,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 14,
-        "dmin": 0.2,
-        "rms": 0.5,
-        "gap": 117,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.1 - 27 km NE of Beluga, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -150.686,
-          61.291,
-          54.4
-        ]
-      },
-      "id": "aka2026yxlvjl"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.9,
-        "place": "139 km SSE of Perryville, Alaska",
-        "time": 1797512329186,
-        "updated": 1797512839727,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxlqfo",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yxlqfo.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 2.283,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 234,
-        "net": "ak",
-        "code": "a2026yxlqfo",
-        "ids": ",aka2026yxlqfo,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,shakemap,",
-        "nst": 35,
-        "dmin": 1.4,
-        "rms": 0.6,
-        "gap": 207,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.9 - 139 km SSE of Perryville, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -158.143,
-          54.793,
-          5
-        ]
-      },
-      "id": "aka2026yxlqfo"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.92,
-        "place": "2 km E of The Geysers, CA",
-        "time": 1797512058140,
-        "updated": 1797512154959,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479646",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75479646.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 13,
+        "sig": 283,
         "net": "nc",
-        "code": "75479646",
-        "ids": ",nc75479646,",
-        "sources": ",nc,",
+        "code": "75480136",
+        "ids": ",nc75480136,ew1797598180,",
+        "sources": ",nc,ew,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 9,
-        "dmin": 0.008505,
-        "rms": 0.08,
-        "gap": 66,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 0.9 - 2 km E of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.738502502441,
-          38.7748336791992,
-          2.02999997138977
-        ]
-      },
-      "id": "nc75479646"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.99,
-        "place": "11 km NNE of Yucaipa, CA",
-        "time": 1797511904230,
-        "updated": 1797512109284,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591336",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41591336.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 15,
-        "net": "ci",
-        "code": "41591336",
-        "ids": ",ci41591336,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 41,
-        "dmin": 0.04855,
+        "nst": 64,
+        "dmin": 0.1102,
         "rms": 0.13,
-        "gap": 33,
+        "gap": 158,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.0 - 11 km NNE of Yucaipa, CA"
+        "title": "M 4.3 - 9 km ESE of Lopez Point, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.985,
-          34.12,
-          6.48
+          -121.477668762207,
+          35.9936676025391,
+          8.10999965667725
         ]
       },
-      "id": "ci41591336"
+      "id": "nc75480136"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 0.22,
-        "place": "9 km WNW of Cobb, CA",
-        "time": 1797510899380,
-        "updated": 1797510994895,
+        "mag": 1.86,
+        "place": "16 km NW of Pinnacles, CA",
+        "time": 1797596951690,
+        "updated": 1797597046552,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479641",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75479641.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480111",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75480111.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 1,
+        "sig": 53,
         "net": "nc",
-        "code": "75479641",
-        "ids": ",nc75479641,",
+        "code": "75480111",
+        "ids": ",nc75480111,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 7,
-        "dmin": 0.009727,
-        "rms": 0.01,
-        "gap": 131,
+        "nst": 24,
+        "dmin": 0.03204,
+        "rms": 0.2,
+        "gap": 51,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 0.2 - 9 km WNW of Cobb, CA"
+        "title": "M 1.9 - 16 km NW of Pinnacles, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.823669433594,
-          38.841667175293,
-          1.8400000333786
+          -121.279998779297,
+          36.6266670227051,
+          4.3899998664856
         ]
       },
-      "id": "nc75479641"
+      "id": "nc75480111"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.26,
-        "place": "4 km W of Cobb, CA",
-        "time": 1797510309090,
-        "updated": 1797510404961,
+        "mag": 0.7,
+        "place": "73 km NW of Ninilchik, Alaska",
+        "time": 1797596722063,
+        "updated": 1797596771986,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479636",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75479636.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzgnpc",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yzgnpc.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 24,
-        "net": "nc",
-        "code": "75479636",
-        "ids": ",nc75479636,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 21,
-        "dmin": 0.0154,
-        "rms": 0.08,
-        "gap": 79,
-        "magType": "md",
+        "sig": 8,
+        "net": "ak",
+        "code": "a2026yzgnpc",
+        "ids": ",aka2026yzgnpc,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 9,
+        "dmin": 0,
+        "rms": 0.5,
+        "gap": 173,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.3 - 4 km W of Cobb, CA"
+        "title": "M 0.7 - 73 km NW of Ninilchik, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.773666381836,
-          38.8153343200684,
-          -0.360000014305115
+          -152.746,
+          60.434,
+          18.3
         ]
       },
-      "id": "nc75479636"
+      "id": "aka2026yzgnpc"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.83,
+        "place": "14 km ESE of Pāhala, Hawaii",
+        "time": 1797596682680,
+        "updated": 1797596890180,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086412",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75086412.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 52,
+        "net": "hv",
+        "code": "75086412",
+        "ids": ",hv75086412,",
+        "sources": ",hv,",
+        "types": ",origin,phase-data,",
+        "nst": 29,
+        "dmin": 0.09451,
+        "rms": 0.140000001,
+        "gap": 234,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.8 - 14 km ESE of Pāhala, Hawaii"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.364837646484,
+          19.1334991455078,
+          29.0300006866455
+        ]
+      },
+      "id": "hv75086412"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.45,
+        "place": "4 km SSE of Mentone, CA",
+        "time": 1797596663080,
+        "updated": 1797597336460,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591792",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41591792.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 32,
+        "net": "ci",
+        "code": "41591792",
+        "ids": ",ci41591792,",
+        "sources": ",ci,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 80,
+        "dmin": 0.002981,
+        "rms": 0.17,
+        "gap": 39,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.5 - 4 km SSE of Mentone, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.116,
+          34.0355,
+          9.79
+        ]
+      },
+      "id": "ci41591792"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "32 km SSE of La Libertad, El Salvador",
+        "time": 1797596603335,
+        "updated": 1797597708040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u724",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u724.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u724",
+        "ids": ",us7000u724,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 55,
+        "dmin": 0.489,
+        "rms": 0.82,
+        "gap": 194,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 32 km SSE of La Libertad, El Salvador"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.2556,
+          13.2001,
+          66.509
+        ]
+      },
+      "id": "us7000u724"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.2,
+        "place": "26 km WNW of Anchor Point, Alaska",
+        "time": 1797596265978,
+        "updated": 1797596387943,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzghab",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yzghab.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 74,
+        "net": "ak",
+        "code": "a2026yzghab",
+        "ids": ",aka2026yzghab,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 44,
+        "dmin": 0.3,
+        "rms": 0.7,
+        "gap": 88,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.2 - 26 km WNW of Anchor Point, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.289,
+          59.834,
+          75.5
+        ]
+      },
+      "id": "aka2026yzghab"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.15,
+        "place": "19 km W of Volcano, Hawaii",
+        "time": 1797595720520,
+        "updated": 1797595928730,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086407",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75086407.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 71,
+        "net": "hv",
+        "code": "75086407",
+        "ids": ",hv75086407,",
+        "sources": ",hv,",
+        "types": ",origin,phase-data,",
+        "nst": 44,
+        "dmin": 0.05407,
+        "rms": 0.209999993,
+        "gap": 38,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.2 - 19 km W of Volcano, Hawaii"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.419662475586,
+          19.4491672515869,
+          4.88000011444092
+        ]
+      },
+      "id": "hv75086407"
     }
   ],
   "bbox": [
-    -158.254,
-    33.83033,
-    -0.36000001430512,
-    -116.985,
-    61.291,
-    54.4
+    -155.41966247559,
+    13.2001,
+    4.3899998664856,
+    -89.2556,
+    60.434,
+    75.5
   ]
 }
