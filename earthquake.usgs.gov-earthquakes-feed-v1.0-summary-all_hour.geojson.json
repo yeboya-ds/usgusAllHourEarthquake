@@ -1,341 +1,221 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797598504000,
+    "generated": 1797682974000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 8
+    "count": 5
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.29,
-        "place": "9 km ESE of Lopez Point, CA",
-        "time": 1797598177390,
-        "updated": 1797598453929,
+        "mag": 1.23,
+        "place": "15 km S of Tres Pinos, CA",
+        "time": 1797682805300,
+        "updated": 1797682903384,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75480136.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480631",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75480631.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 283,
+        "sig": 23,
         "net": "nc",
-        "code": "75480136",
-        "ids": ",nc75480136,ew1797598180,",
-        "sources": ",nc,ew,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 64,
-        "dmin": 0.1102,
-        "rms": 0.13,
-        "gap": 158,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 4.3 - 9 km ESE of Lopez Point, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -121.477668762207,
-          35.9936676025391,
-          8.10999965667725
-        ]
-      },
-      "id": "nc75480136"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.86,
-        "place": "16 km NW of Pinnacles, CA",
-        "time": 1797596951690,
-        "updated": 1797597046552,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480111",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75480111.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 53,
-        "net": "nc",
-        "code": "75480111",
-        "ids": ",nc75480111,",
+        "code": "75480631",
+        "ids": ",nc75480631,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 24,
-        "dmin": 0.03204,
-        "rms": 0.2,
-        "gap": 51,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 1.9 - 16 km NW of Pinnacles, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -121.279998779297,
-          36.6266670227051,
-          4.3899998664856
-        ]
-      },
-      "id": "nc75480111"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.7,
-        "place": "73 km NW of Ninilchik, Alaska",
-        "time": 1797596722063,
-        "updated": 1797596771986,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzgnpc",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yzgnpc.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 8,
-        "net": "ak",
-        "code": "a2026yzgnpc",
-        "ids": ",aka2026yzgnpc,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
         "nst": 9,
-        "dmin": 0,
-        "rms": 0.5,
-        "gap": 173,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 0.7 - 73 km NW of Ninilchik, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -152.746,
-          60.434,
-          18.3
-        ]
-      },
-      "id": "aka2026yzgnpc"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.83,
-        "place": "14 km ESE of Pāhala, Hawaii",
-        "time": 1797596682680,
-        "updated": 1797596890180,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086412",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75086412.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 52,
-        "net": "hv",
-        "code": "75086412",
-        "ids": ",hv75086412,",
-        "sources": ",hv,",
-        "types": ",origin,phase-data,",
-        "nst": 29,
-        "dmin": 0.09451,
-        "rms": 0.140000001,
-        "gap": 234,
+        "dmin": 0.04729,
+        "rms": 0.18,
+        "gap": 83,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.8 - 14 km ESE of Pāhala, Hawaii"
+        "title": "M 1.2 - 15 km S of Tres Pinos, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -155.364837646484,
-          19.1334991455078,
-          29.0300006866455
+          -121.318168640137,
+          36.6581649780273,
+          1.80999994277954
         ]
       },
-      "id": "hv75086412"
+      "id": "nc75480631"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.45,
-        "place": "4 km SSE of Mentone, CA",
-        "time": 1797596663080,
-        "updated": 1797597336460,
+        "mag": 1.1,
+        "place": "6 km WNW of The Geysers, CA",
+        "time": 1797681625940,
+        "updated": 1797681723994,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591792",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41591792.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480621",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75480621.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 32,
+        "sig": 19,
+        "net": "nc",
+        "code": "75480621",
+        "ids": ",nc75480621,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 12,
+        "dmin": 0.0143,
+        "rms": 0.02,
+        "gap": 80,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.1 - 6 km WNW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.815330505371,
+          38.7994995117188,
+          3.22000002861023
+        ]
+      },
+      "id": "nc75480621"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.03,
+        "place": "19 km NNE of Indio, CA",
+        "time": 1797681280110,
+        "updated": 1797681929050,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592232",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41592232.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 63,
         "net": "ci",
-        "code": "41591792",
-        "ids": ",ci41591792,",
+        "code": "41592232",
+        "ids": ",ci41592232,",
         "sources": ",ci,",
         "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 80,
-        "dmin": 0.002981,
-        "rms": 0.17,
+        "nst": 72,
+        "dmin": 0.03655,
+        "rms": 0.18,
         "gap": 39,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.5 - 4 km SSE of Mentone, CA"
+        "title": "M 2.0 - 19 km NNE of Indio, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.116,
-          34.0355,
-          9.79
+          -116.16883,
+          33.889,
+          4.7
         ]
       },
-      "id": "ci41591792"
+      "id": "ci41592232"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.3,
-        "place": "32 km SSE of La Libertad, El Salvador",
-        "time": 1797596603335,
-        "updated": 1797597708040,
+        "mag": 2.57,
+        "place": "17 km S of Rancho Palos Verdes, CA",
+        "time": 1797680044310,
+        "updated": 1797681068920,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u724",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u724.geojson",
-        "felt": null,
-        "cdi": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592224",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41592224.geojson",
+        "felt": 8,
+        "cdi": 3.1,
         "mmi": null,
         "alert": null,
-        "status": "reviewed",
+        "status": "automatic",
         "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000u724",
-        "ids": ",us7000u724,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 55,
-        "dmin": 0.489,
-        "rms": 0.82,
-        "gap": 194,
-        "magType": "mb",
+        "sig": 104,
+        "net": "ci",
+        "code": "41592224",
+        "ids": ",ci41592224,",
+        "sources": ",ci,",
+        "types": ",dyfi,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 123,
+        "dmin": 0.129,
+        "rms": 0.3,
+        "gap": 118,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 4.3 - 32 km SSE of La Libertad, El Salvador"
+        "title": "M 2.6 - 17 km S of Rancho Palos Verdes, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.2556,
-          13.2001,
-          66.509
+          -118.36133,
+          33.59633,
+          1.9
         ]
       },
-      "id": "us7000u724"
+      "id": "ci41592224"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.2,
-        "place": "26 km WNW of Anchor Point, Alaska",
-        "time": 1797596265978,
-        "updated": 1797596387943,
+        "mag": 1.06,
+        "place": "11 km ENE of Borrego Springs, CA",
+        "time": 1797679963320,
+        "updated": 1797680176706,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzghab",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yzghab.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592216",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41592216.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 74,
-        "net": "ak",
-        "code": "a2026yzghab",
-        "ids": ",aka2026yzghab,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 44,
-        "dmin": 0.3,
-        "rms": 0.7,
-        "gap": 88,
+        "sig": 17,
+        "net": "ci",
+        "code": "41592216",
+        "ids": ",ci41592216,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 66,
+        "dmin": 0.09192,
+        "rms": 0.19,
+        "gap": 23,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.2 - 26 km WNW of Anchor Point, Alaska"
+        "title": "M 1.1 - 11 km ENE of Borrego Springs, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -152.289,
-          59.834,
-          75.5
+          -116.268,
+          33.28717,
+          11.48
         ]
       },
-      "id": "aka2026yzghab"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.15,
-        "place": "19 km W of Volcano, Hawaii",
-        "time": 1797595720520,
-        "updated": 1797595928730,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086407",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75086407.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 71,
-        "net": "hv",
-        "code": "75086407",
-        "ids": ",hv75086407,",
-        "sources": ",hv,",
-        "types": ",origin,phase-data,",
-        "nst": 44,
-        "dmin": 0.05407,
-        "rms": 0.209999993,
-        "gap": 38,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.2 - 19 km W of Volcano, Hawaii"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -155.419662475586,
-          19.4491672515869,
-          4.88000011444092
-        ]
-      },
-      "id": "hv75086407"
+      "id": "ci41592216"
     }
   ],
   "bbox": [
-    -155.41966247559,
-    13.2001,
-    4.3899998664856,
-    -89.2556,
-    60.434,
-    75.5
+    -122.81533050537,
+    33.28717,
+    1.8099999427795,
+    -116.16883,
+    38.799499511719,
+    11.48
   ]
 }
