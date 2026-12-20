@@ -1,64 +1,224 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797682974000,
+    "generated": 1797769810000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 5
+    "count": 14
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.23,
-        "place": "15 km S of Tres Pinos, CA",
-        "time": 1797682805300,
-        "updated": 1797682903384,
+        "mag": 0.8,
+        "place": "81 km NNW of Karluk, Alaska",
+        "time": 1797769574746,
+        "updated": 1797769609464,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480631",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75480631.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zcypqz",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zcypqz.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 23,
-        "net": "nc",
-        "code": "75480631",
-        "ids": ",nc75480631,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 9,
-        "dmin": 0.04729,
-        "rms": 0.18,
-        "gap": 83,
-        "magType": "md",
+        "sig": 10,
+        "net": "ak",
+        "code": "a2026zcypqz",
+        "ids": ",aka2026zcypqz,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 7,
+        "dmin": 0.1,
+        "rms": 0.2,
+        "gap": 166,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.2 - 15 km S of Tres Pinos, CA"
+        "title": "M 0.8 - 81 km NNW of Karluk, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.318168640137,
-          36.6581649780273,
-          1.80999994277954
+          -154.922,
+          58.256,
+          5
         ]
       },
-      "id": "nc75480631"
+      "id": "aka2026zcypqz"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.1,
-        "place": "6 km WNW of The Geysers, CA",
-        "time": 1797681625940,
-        "updated": 1797681723994,
+        "mag": 1.06,
+        "place": "2 km ESE of The Geysers, CA",
+        "time": 1797769545230,
+        "updated": 1797769640974,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480621",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75480621.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481121",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481121.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 17,
+        "net": "nc",
+        "code": "75481121",
+        "ids": ",nc75481121,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 13,
+        "dmin": 0.01061,
+        "rms": 0.02,
+        "gap": 72,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.1 - 2 km ESE of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.739501953125,
+          38.772834777832,
+          0.769999980926514
+        ]
+      },
+      "id": "nc75481121"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.73,
+        "place": "26 km ENE of Pine Valley, CA",
+        "time": 1797767943860,
+        "updated": 1797768151072,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592712",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41592712.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 8,
+        "net": "ci",
+        "code": "41592712",
+        "ids": ",ci41592712,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 29,
+        "dmin": 0.06409,
+        "rms": 0.17,
+        "gap": 82,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.7 - 26 km ENE of Pine Valley, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.2635,
+          32.89983,
+          9.65
+        ]
+      },
+      "id": "ci41592712"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.93,
+        "place": "18 km ESE of Little Lake, CA",
+        "time": 1797767748170,
+        "updated": 1797767953512,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592704",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41592704.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 13,
+        "net": "ci",
+        "code": "41592704",
+        "ids": ",ci41592704,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 21,
+        "dmin": 0.07069,
+        "rms": 0.12,
+        "gap": 56,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.9 - 18 km ESE of Little Lake, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.71983,
+          35.86917,
+          10.51
+        ]
+      },
+      "id": "ci41592704"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.77,
+        "place": "10 km WNW of The Geysers, CA",
+        "time": 1797767710770,
+        "updated": 1797767804440,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481101",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481101.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 9,
+        "net": "nc",
+        "code": "75481101",
+        "ids": ",nc75481101,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 12,
+        "dmin": 0.00619,
+        "rms": 0.02,
+        "gap": 92,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.8 - 10 km WNW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.853332519531,
+          38.8219985961914,
+          2.49000000953674
+        ]
+      },
+      "id": "nc75481101"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.11,
+        "place": "2 km WSW of Anderson Springs, CA",
+        "time": 1797767335120,
+        "updated": 1797767429175,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481096",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481096.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -67,155 +227,355 @@
         "tsunami": 0,
         "sig": 19,
         "net": "nc",
-        "code": "75480621",
-        "ids": ",nc75480621,",
+        "code": "75481096",
+        "ids": ",nc75481096,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 12,
-        "dmin": 0.0143,
+        "nst": 8,
+        "dmin": 0.01021,
         "rms": 0.02,
-        "gap": 80,
+        "gap": 163,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.1 - 6 km WNW of The Geysers, CA"
+        "title": "M 1.1 - 2 km WSW of Anderson Springs, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.815330505371,
-          38.7994995117188,
-          3.22000002861023
+          -122.71183013916,
+          38.7709999084473,
+          1.92999994754791
         ]
       },
-      "id": "nc75480621"
+      "id": "nc75481096"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.03,
-        "place": "19 km NNE of Indio, CA",
-        "time": 1797681280110,
-        "updated": 1797681929050,
+        "mag": 2.17,
+        "place": "3 km ENE of San Ramon, CA",
+        "time": 1797767213240,
+        "updated": 1797768446049,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592232",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41592232.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481091",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481091.geojson",
+        "felt": 2,
+        "cdi": 2,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 73,
+        "net": "nc",
+        "code": "75481091",
+        "ids": ",nc75481091,",
+        "sources": ",nc,",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 30,
+        "dmin": 0.01424,
+        "rms": 0.06,
+        "gap": 60,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.2 - 3 km ENE of San Ramon, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.946502685547,
+          37.7934989929199,
+          7.51999998092651
+        ]
+      },
+      "id": "nc75481091"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.31,
+        "place": "8 km NW of The Geysers, CA",
+        "time": 1797767134370,
+        "updated": 1797767229178,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481086",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481086.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 63,
-        "net": "ci",
-        "code": "41592232",
-        "ids": ",ci41592232,",
-        "sources": ",ci,",
-        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 72,
-        "dmin": 0.03655,
-        "rms": 0.18,
-        "gap": 39,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.0 - 19 km NNE of Indio, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.16883,
-          33.889,
-          4.7
-        ]
-      },
-      "id": "ci41592232"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.57,
-        "place": "17 km S of Rancho Palos Verdes, CA",
-        "time": 1797680044310,
-        "updated": 1797681068920,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592224",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41592224.geojson",
-        "felt": 8,
-        "cdi": 3.1,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 104,
-        "net": "ci",
-        "code": "41592224",
-        "ids": ",ci41592224,",
-        "sources": ",ci,",
-        "types": ",dyfi,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 123,
-        "dmin": 0.129,
-        "rms": 0.3,
-        "gap": 118,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.6 - 17 km S of Rancho Palos Verdes, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.36133,
-          33.59633,
-          1.9
-        ]
-      },
-      "id": "ci41592224"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.06,
-        "place": "11 km ENE of Borrego Springs, CA",
-        "time": 1797679963320,
-        "updated": 1797680176706,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592216",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41592216.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 17,
-        "net": "ci",
-        "code": "41592216",
-        "ids": ",ci41592216,",
-        "sources": ",ci,",
+        "sig": 1,
+        "net": "nc",
+        "code": "75481086",
+        "ids": ",nc75481086,",
+        "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 66,
-        "dmin": 0.09192,
-        "rms": 0.19,
-        "gap": 23,
-        "magType": "ml",
+        "nst": 10,
+        "dmin": 0.006825,
+        "rms": 0.03,
+        "gap": 81,
+        "magType": "md",
         "type": "earthquake",
-        "title": "M 1.1 - 11 km ENE of Borrego Springs, CA"
+        "title": "M 0.3 - 8 km NW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.268,
-          33.28717,
-          11.48
+          -122.813003540039,
+          38.829833984375,
+          1.52999997138977
         ]
       },
-      "id": "ci41592216"
+      "id": "nc75481086"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.6,
+        "place": "54 km WNW of Anchor Point, Alaska",
+        "time": 1797767095548,
+        "updated": 1797767232364,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zcxfct",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zcxfct.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 39,
+        "net": "ak",
+        "code": "a2026zcxfct",
+        "ids": ",aka2026zcxfct,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 0.2,
+        "rms": 0.5,
+        "gap": 107,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.6 - 54 km WNW of Anchor Point, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.775,
+          59.894,
+          101.4
+        ]
+      },
+      "id": "aka2026zcxfct"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.9,
+        "place": "10 km WNW of The Geysers, CA",
+        "time": 1797766981890,
+        "updated": 1797767079379,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481081",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481081.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 12,
+        "net": "nc",
+        "code": "75481081",
+        "ids": ",nc75481081,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 16,
+        "dmin": 0.001546,
+        "rms": 0.02,
+        "gap": 115,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.9 - 10 km WNW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.857002258301,
+          38.826000213623,
+          2.21000003814697
+        ]
+      },
+      "id": "nc75481081"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.42,
+        "place": "8 km W of Cobb, CA",
+        "time": 1797766852430,
+        "updated": 1797766949480,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481076",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481076.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 3,
+        "net": "nc",
+        "code": "75481076",
+        "ids": ",nc75481076,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 10,
+        "dmin": 0.01249,
+        "rms": 0.01,
+        "gap": 77,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.4 - 8 km W of Cobb, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.817001342773,
+          38.8346672058105,
+          1.96000003814697
+        ]
+      },
+      "id": "nc75481076"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.9,
+        "place": "13 km NNW of Ninilchik, Alaska",
+        "time": 1797766785128,
+        "updated": 1797766852614,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zcxbja",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zcxbja.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 56,
+        "net": "ak",
+        "code": "a2026zcxbja",
+        "ids": ",aka2026zcxbja,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 27,
+        "dmin": 0.5,
+        "rms": 0.4,
+        "gap": 85,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.9 - 13 km NNW of Ninilchik, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.753,
+          60.161,
+          70.8
+        ]
+      },
+      "id": "aka2026zcxbja"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.18,
+        "place": "6 km WNW of Cobb, CA",
+        "time": 1797766700800,
+        "updated": 1797766794222,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481071",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481071.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 21,
+        "net": "nc",
+        "code": "75481071",
+        "ids": ",nc75481071,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 13,
+        "dmin": 0.003166,
+        "rms": 0.02,
+        "gap": 119,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.2 - 6 km WNW of Cobb, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.79133605957,
+          38.835334777832,
+          2.27999997138977
+        ]
+      },
+      "id": "nc75481071"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.81,
+        "place": "13 km N of Morgan Hill, CA",
+        "time": 1797766674480,
+        "updated": 1797766964420,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481066",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481066.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 50,
+        "net": "nc",
+        "code": "75481066",
+        "ids": ",nc75481066,",
+        "sources": ",nc,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
+        "nst": 28,
+        "dmin": 0.03662,
+        "rms": 0.05,
+        "gap": 78,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.8 - 13 km N of Morgan Hill, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.629333496094,
+          37.2480010986328,
+          2.84999990463257
+        ]
+      },
+      "id": "nc75481066"
     }
   ],
   "bbox": [
-    -122.81533050537,
-    33.28717,
-    1.8099999427795,
-    -116.16883,
-    38.799499511719,
-    11.48
+    -154.922,
+    32.89983,
+    0.76999998092651,
+    -116.2635,
+    60.161,
+    101.4
   ]
 }
