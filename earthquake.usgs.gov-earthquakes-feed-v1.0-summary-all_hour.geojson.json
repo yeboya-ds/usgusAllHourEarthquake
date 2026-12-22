@@ -1,381 +1,141 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797867503000,
+    "generated": 1797948869000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 9
+    "count": 3
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 0.7,
-        "place": "77 km W of Salamatof, Alaska",
-        "time": 1797866825045,
-        "updated": 1797866858703,
+        "mag": 2.4,
+        "place": "54 km SSW of Skwentna, Alaska",
+        "time": 1797948289541,
+        "updated": 1797948382053,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfarao",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zfarao.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgtxyf",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zgtxyf.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 8,
+        "sig": 89,
         "net": "ak",
-        "code": "a2026zfarao",
-        "ids": ",aka2026zfarao,",
+        "code": "a2026zgtxyf",
+        "ids": ",aka2026zgtxyf,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 39,
+        "dmin": 0.1,
+        "rms": 0.8,
+        "gap": 106,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.4 - 54 km SSW of Skwentna, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.869,
+          61.554,
+          0.7
+        ]
+      },
+      "id": "aka2026zgtxyf"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.07,
+        "place": "8 km WSW of Manhattan Beach, CA",
+        "time": 1797947369260,
+        "updated": 1797947584102,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593272",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41593272.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 66,
+        "net": "ci",
+        "code": "41593272",
+        "ids": ",ci41593272,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 73,
+        "dmin": 0.09959,
+        "rms": 0.23,
+        "gap": 114,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.1 - 8 km WSW of Manhattan Beach, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48933,
+          33.85867,
+          10.43
+        ]
+      },
+      "id": "ci41593272"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.9,
+        "place": "76 km NNW of Yakutat, Alaska",
+        "time": 1797946143840,
+        "updated": 1797946242030,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgstgl",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zgstgl.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 56,
+        "net": "ak",
+        "code": "a2026zgstgl",
+        "ids": ",aka2026zgstgl,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
         "nst": 8,
-        "dmin": 0.1,
-        "rms": 0.1,
-        "gap": 83,
+        "dmin": 0.5,
+        "rms": 0.5,
+        "gap": 158,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 0.7 - 77 km W of Salamatof, Alaska"
+        "title": "M 1.9 - 76 km NNW of Yakutat, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -152.729,
-          60.537,
-          7.3
+          -140.429,
+          60.138,
+          1.8
         ]
       },
-      "id": "aka2026zfarao"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.9,
-        "place": "12 km SSE of Elmendorf Air Force Base, Alaska",
-        "time": 1797865916805,
-        "updated": 1797866013505,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfadwc",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zfadwc.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 56,
-        "net": "ak",
-        "code": "a2026zfadwc",
-        "ids": ",aka2026zfadwc,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 30,
-        "dmin": 0.1,
-        "rms": 0.7,
-        "gap": 92,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.9 - 12 km SSE of Elmendorf Air Force Base, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -149.581,
-          61.144,
-          35.9
-        ]
-      },
-      "id": "aka2026zfadwc"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.7,
-        "place": "6 km SW of Pāhala, Hawaii",
-        "time": 1797865672100,
-        "updated": 1797865885270,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087527",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75087527.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 44,
-        "net": "hv",
-        "code": "75087527",
-        "ids": ",hv75087527,",
-        "sources": ",hv,",
-        "types": ",origin,phase-data,",
-        "nst": 15,
-        "dmin": 0.09439,
-        "rms": 0.180000007,
-        "gap": 213,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 1.7 - 6 km SW of Pāhala, Hawaii"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -155.517669677734,
-          19.1551666259766,
-          29.6499996185303
-        ]
-      },
-      "id": "hv75087527"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.1,
-        "place": "6 km NW of San Jacinto, CA",
-        "time": 1797865388000,
-        "updated": 1797865590883,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593056",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41593056.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 19,
-        "net": "ci",
-        "code": "41593056",
-        "ids": ",ci41593056,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 42,
-        "dmin": 0.03821,
-        "rms": 0.19,
-        "gap": 46,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.1 - 6 km NW of San Jacinto, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.0095,
-          33.82417,
-          13.44
-        ]
-      },
-      "id": "ci41593056"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.9,
-        "place": "8 km SSW of Point Possession, Alaska",
-        "time": 1797865242666,
-        "updated": 1797865321633,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zezudw",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zezudw.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 56,
-        "net": "ak",
-        "code": "a2026zezudw",
-        "ids": ",aka2026zezudw,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 25,
-        "dmin": 0.4,
-        "rms": 0.4,
-        "gap": 76,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.9 - 8 km SSW of Point Possession, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -150.732,
-          60.852,
-          22.1
-        ]
-      },
-      "id": "aka2026zezudw"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.55,
-        "place": "24 km SE of Campo, CA",
-        "time": 1797865198590,
-        "updated": 1797865408357,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593048",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41593048.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 37,
-        "net": "ci",
-        "code": "41593048",
-        "ids": ",ci41593048,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 24,
-        "dmin": 0.2517,
-        "rms": 0.18,
-        "gap": 130,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.6 - 24 km SE of Campo, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.30467,
-          32.44183,
-          15.71
-        ]
-      },
-      "id": "ci41593048"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.7,
-        "place": "7 km SE of Happy Valley, Alaska",
-        "time": 1797864863176,
-        "updated": 1797864932753,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zezors",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zezors.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 44,
-        "net": "ak",
-        "code": "a2026zezors",
-        "ids": ",aka2026zezors,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 20,
-        "dmin": 0.4,
-        "rms": 0.4,
-        "gap": 113,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.7 - 7 km SE of Happy Valley, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -151.634,
-          59.901,
-          54.9
-        ]
-      },
-      "id": "aka2026zezors"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.8,
-        "place": "58 km WNW of Ninilchik, Alaska",
-        "time": 1797864094169,
-        "updated": 1797864161905,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zezdra",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zezdra.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 10,
-        "net": "ak",
-        "code": "a2026zezdra",
-        "ids": ",aka2026zezdra,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 11,
-        "dmin": 0.2,
-        "rms": 0.1,
-        "gap": 196,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 0.8 - 58 km WNW of Ninilchik, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -152.637,
-          60.259,
-          151
-        ]
-      },
-      "id": "aka2026zezdra"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.77,
-        "place": "2 km N of The Geysers, CA",
-        "time": 1797864036920,
-        "updated": 1797864133792,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481591",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481591.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 9,
-        "net": "nc",
-        "code": "75481591",
-        "ids": ",nc75481591,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 10,
-        "dmin": 0.008114,
-        "rms": 0.02,
-        "gap": 117,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 0.8 - 2 km N of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.759666442871,
-          38.7924995422363,
-          2.71000003814697
-        ]
-      },
-      "id": "nc75481591"
+      "id": "aka2026zgstgl"
     }
   ],
   "bbox": [
-    -155.51766967773,
-    19.155166625977,
-    2.710000038147,
-    -116.30467,
-    61.144,
-    151
+    -151.869,
+    33.85867,
+    0.7,
+    -118.48933,
+    61.554,
+    10.43
   ]
 }
