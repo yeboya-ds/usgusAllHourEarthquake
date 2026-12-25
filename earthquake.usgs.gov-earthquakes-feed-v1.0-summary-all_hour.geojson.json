@@ -1,381 +1,301 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798120759000,
+    "generated": 1798207060000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 9
+    "count": 7
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.1,
-        "place": "54 km ESE of Knik River, Alaska",
-        "time": 1798120452592,
-        "updated": 1798120643024,
+        "mag": 2.2,
+        "place": "98 km SE of Ugashik, Alaska",
+        "time": 1798206234335,
+        "updated": 1798206312054,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zklqfc",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zklqfc.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmhhug",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zmhhug.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 19,
+        "sig": 74,
         "net": "ak",
-        "code": "a2026zklqfc",
-        "ids": ",aka2026zklqfc,",
+        "code": "a2026zmhhug",
+        "ids": ",aka2026zmhhug,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 6,
-        "dmin": 0.2,
-        "rms": 0.4,
-        "gap": 180,
+        "nst": 19,
+        "dmin": 0.7,
+        "rms": 0.7,
+        "gap": 238,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.1 - 54 km ESE of Knik River, Alaska"
+        "title": "M 2.2 - 98 km SE of Ugashik, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -147.968,
-          61.27,
+          -156.169,
+          56.93,
+          11.4
+        ]
+      },
+      "id": "aka2026zmhhug"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.07,
+        "place": "5 km NW of The Geysers, CA",
+        "time": 1798205646560,
+        "updated": 1798205745321,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483946",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483946.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 18,
+        "net": "nc",
+        "code": "75483946",
+        "ids": ",nc75483946,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 26,
+        "dmin": 0.0002729,
+        "rms": 0.01,
+        "gap": 45,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.1 - 5 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.794998168945,
+          38.8078346252441,
+          3.24000000953674
+        ]
+      },
+      "id": "nc75483946"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.3,
+        "place": "34 km W of Anchor Point, Alaska",
+        "time": 1798205350097,
+        "updated": 1798205402880,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmgvbj",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zmgvbj.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 26,
+        "net": "ak",
+        "code": "a2026zmgvbj",
+        "ids": ",aka2026zmgvbj,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 7,
+        "dmin": 0.4,
+        "rms": 1.1,
+        "gap": 309,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.3 - 34 km W of Anchor Point, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.44,
+          59.802,
           5
         ]
       },
-      "id": "aka2026zklqfc"
+      "id": "aka2026zmgvbj"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.21,
-        "place": "4 km NNE of Beaumont, CA",
-        "time": 1798119473320,
-        "updated": 1798120131380,
+        "mag": 0.76,
+        "place": "5 km NW of The Geysers, CA",
+        "time": 1798205119380,
+        "updated": 1798205214772,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379823",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41379823.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 23,
-        "net": "ci",
-        "code": "41379823",
-        "ids": ",ci41379823,",
-        "sources": ",ci,",
-        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
-        "nst": 62,
-        "dmin": 0.04658,
-        "rms": 0.15,
-        "gap": 32,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.2 - 4 km NNE of Beaumont, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.964,
-          33.966,
-          7.94
-        ]
-      },
-      "id": "ci41379823"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.89,
-        "place": "6 km SW of Volcano, Hawaii",
-        "time": 1798119323730,
-        "updated": 1798119542290,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75088897",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75088897.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483941",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483941.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 55,
-        "net": "hv",
-        "code": "75088897",
-        "ids": ",hv75088897,",
-        "sources": ",hv,",
-        "types": ",origin,phase-data,",
-        "nst": 20,
-        "dmin": 0.01171,
-        "rms": 0.239999995,
-        "gap": 48,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.9 - 6 km SW of Volcano, Hawaii"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -155.279327392578,
-          19.405834197998,
-          0.230000004172325
-        ]
-      },
-      "id": "hv75088897"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.03,
-        "place": "20 km SSW of San Pedro, CA",
-        "time": 1798119201810,
-        "updated": 1798119416201,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379815",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41379815.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 63,
-        "net": "ci",
-        "code": "41379815",
-        "ids": ",ci41379815,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 77,
-        "dmin": 0.156,
-        "rms": 0.31,
-        "gap": 114,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.0 - 20 km SSW of San Pedro, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.34267,
-          33.56167,
-          0.62
-        ]
-      },
-      "id": "ci41379815"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.1,
-        "place": "33 km SW of Karluk, Alaska",
-        "time": 1798118403836,
-        "updated": 1798118486532,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkkmpd",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zkkmpd.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 68,
-        "net": "ak",
-        "code": "a2026zkkmpd",
-        "ids": ",aka2026zkkmpd,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 20,
-        "dmin": 0.8,
-        "rms": 0.6,
-        "gap": 155,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.1 - 33 km SW of Karluk, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -154.831,
-          57.344,
-          29.4
-        ]
-      },
-      "id": "aka2026zkkmpd"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.1,
-        "place": "29 km WNW of Happy Valley, Alaska",
-        "time": 1798118349667,
-        "updated": 1798118482217,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkklsl",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zkklsl.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 68,
-        "net": "ak",
-        "code": "a2026zkklsl",
-        "ids": ",aka2026zkklsl,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 51,
-        "dmin": 0.2,
-        "rms": 0.7,
-        "gap": 72,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.1 - 29 km WNW of Happy Valley, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -152.229,
-          60.043,
-          68.7
-        ]
-      },
-      "id": "aka2026zkklsl"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.1,
-        "place": "25 km SW of Susitna, Alaska",
-        "time": 1798118118704,
-        "updated": 1798118313445,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkkifu",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zkkifu.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 68,
-        "net": "ak",
-        "code": "a2026zkkifu",
-        "ids": ",aka2026zkkifu,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 44,
-        "dmin": 0.1,
-        "rms": 0.7,
-        "gap": 71,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.1 - 25 km SW of Susitna, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -150.902,
-          61.416,
-          66.9
-        ]
-      },
-      "id": "aka2026zkkifu"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.6,
-        "place": "22 km WNW of Happy Valley, Alaska",
-        "time": 1798118010762,
-        "updated": 1798118192832,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkkgxq",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zkkgxq.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 39,
-        "net": "ak",
-        "code": "a2026zkkgxq",
-        "ids": ",aka2026zkkgxq,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 6,
-        "dmin": 0.3,
-        "rms": 0.7,
-        "gap": 278,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.6 - 22 km WNW of Happy Valley, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -152.106,
-          60.021,
-          45
-        ]
-      },
-      "id": "aka2026zkkgxq"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.28,
-        "place": "15 km ENE of Alum Rock, CA",
-        "time": 1798117555680,
-        "updated": 1798117649918,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483526",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483526.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 25,
+        "sig": 9,
         "net": "nc",
-        "code": "75483526",
-        "ids": ",nc75483526,",
+        "code": "75483941",
+        "ids": ",nc75483941,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 13,
-        "dmin": 0.05719,
-        "rms": 0.05,
-        "gap": 76,
+        "nst": 11,
+        "dmin": 0.003248,
+        "rms": 0.02,
+        "gap": 68,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.3 - 15 km ENE of Alum Rock, CA"
+        "title": "M 0.8 - 5 km NW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.671333312988,
-          37.4221649169922,
-          4.28000020980835
+          -122.793334960938,
+          38.8108329772949,
+          3.23000001907349
         ]
       },
-      "id": "nc75483526"
+      "id": "nc75483941"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.64,
+        "place": "10 km NW of The Geysers, CA",
+        "time": 1798204352660,
+        "updated": 1798204450907,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483936",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483936.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 6,
+        "net": "nc",
+        "code": "75483936",
+        "ids": ",nc75483936,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 17,
+        "dmin": 0.002605,
+        "rms": 0.02,
+        "gap": 87,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.6 - 10 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.837501525879,
+          38.8406677246094,
+          1.73000001907349
+        ]
+      },
+      "id": "nc75483936"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.1,
+        "place": "10 km NW of The Geysers, CA",
+        "time": 1798204337130,
+        "updated": 1798205846885,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483931",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483931.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 68,
+        "net": "nc",
+        "code": "75483931",
+        "ids": ",nc75483931,",
+        "sources": ",nc,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 33,
+        "dmin": 0.01709,
+        "rms": 0.03,
+        "gap": 59,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.1 - 10 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.83683013916,
+          38.8401679992676,
+          1.89999997615814
+        ]
+      },
+      "id": "nc75483931"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.1,
+        "place": "57 km E of Pedro Bay, Alaska",
+        "time": 1798203745750,
+        "updated": 1798203892792,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmfxcx",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zmfxcx.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 68,
+        "net": "ak",
+        "code": "a2026zmfxcx",
+        "ids": ",aka2026zmfxcx,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 54,
+        "dmin": 0.1,
+        "rms": 0.6,
+        "gap": 83,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.1 - 57 km E of Pedro Bay, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.092,
+          59.866,
+          129.7
+        ]
+      },
+      "id": "aka2026zmfxcx"
     }
   ],
   "bbox": [
-    -155.27932739258,
-    19.405834197998,
-    0.23000000417232,
-    -116.964,
-    61.416,
-    68.7
+    -156.169,
+    38.807834625244,
+    1.7300000190735,
+    -122.79333496094,
+    59.866,
+    129.7
   ]
 }
