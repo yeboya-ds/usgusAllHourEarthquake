@@ -1,104 +1,64 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798207060000,
+    "generated": 1798291159000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 7
+    "count": 4
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.2,
-        "place": "98 km SE of Ugashik, Alaska",
-        "time": 1798206234335,
-        "updated": 1798206312054,
+        "mag": 1.7,
+        "place": "76 km SSE of Cantwell, Alaska",
+        "time": 1798290630143,
+        "updated": 1798290832663,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmhhug",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zmhhug.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zocfky",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zocfky.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 74,
+        "sig": 44,
         "net": "ak",
-        "code": "a2026zmhhug",
-        "ids": ",aka2026zmhhug,",
+        "code": "a2026zocfky",
+        "ids": ",aka2026zocfky,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 19,
-        "dmin": 0.7,
-        "rms": 0.7,
-        "gap": 238,
+        "nst": 12,
+        "dmin": 0.2,
+        "rms": 0.8,
+        "gap": 90,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.2 - 98 km SE of Ugashik, Alaska"
+        "title": "M 1.7 - 76 km SSE of Cantwell, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -156.169,
-          56.93,
-          11.4
+          -148.129,
+          62.813,
+          61.1
         ]
       },
-      "id": "aka2026zmhhug"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.07,
-        "place": "5 km NW of The Geysers, CA",
-        "time": 1798205646560,
-        "updated": 1798205745321,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483946",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483946.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 18,
-        "net": "nc",
-        "code": "75483946",
-        "ids": ",nc75483946,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 26,
-        "dmin": 0.0002729,
-        "rms": 0.01,
-        "gap": 45,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 1.1 - 5 km NW of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.794998168945,
-          38.8078346252441,
-          3.24000000953674
-        ]
-      },
-      "id": "nc75483946"
+      "id": "aka2026zocfky"
     },
     {
       "type": "Feature",
       "properties": {
         "mag": 1.3,
-        "place": "34 km W of Anchor Point, Alaska",
-        "time": 1798205350097,
-        "updated": 1798205402880,
+        "place": "118 km SE of McCarthy, Alaska",
+        "time": 1798288737393,
+        "updated": 1798288821965,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmgvbj",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zmgvbj.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zobece",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zobece.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -107,195 +67,115 @@
         "tsunami": 0,
         "sig": 26,
         "net": "ak",
-        "code": "a2026zmgvbj",
-        "ids": ",aka2026zmgvbj,",
+        "code": "a2026zobece",
+        "ids": ",aka2026zobece,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
         "nst": 7,
-        "dmin": 0.4,
-        "rms": 1.1,
-        "gap": 309,
+        "dmin": 0.2,
+        "rms": 0.6,
+        "gap": 114,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.3 - 34 km W of Anchor Point, Alaska"
+        "title": "M 1.3 - 118 km SE of McCarthy, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -152.44,
-          59.802,
-          5
+          -141.528,
+          60.613,
+          13.2
         ]
       },
-      "id": "aka2026zmgvbj"
+      "id": "aka2026zobece"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 0.76,
-        "place": "5 km NW of The Geysers, CA",
-        "time": 1798205119380,
-        "updated": 1798205214772,
+        "mag": 2.2,
+        "place": "8 km SE of Petersville, Alaska",
+        "time": 1798288503615,
+        "updated": 1798288683168,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483941",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483941.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zobasl",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zobasl.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 9,
-        "net": "nc",
-        "code": "75483941",
-        "ids": ",nc75483941,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 11,
-        "dmin": 0.003248,
-        "rms": 0.02,
-        "gap": 68,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 0.8 - 5 km NW of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.793334960938,
-          38.8108329772949,
-          3.23000001907349
-        ]
-      },
-      "id": "nc75483941"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.64,
-        "place": "10 km NW of The Geysers, CA",
-        "time": 1798204352660,
-        "updated": 1798204450907,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483936",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483936.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 6,
-        "net": "nc",
-        "code": "75483936",
-        "ids": ",nc75483936,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 17,
-        "dmin": 0.002605,
-        "rms": 0.02,
-        "gap": 87,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 0.6 - 10 km NW of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.837501525879,
-          38.8406677246094,
-          1.73000001907349
-        ]
-      },
-      "id": "nc75483936"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.1,
-        "place": "10 km NW of The Geysers, CA",
-        "time": 1798204337130,
-        "updated": 1798205846885,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483931",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483931.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 68,
-        "net": "nc",
-        "code": "75483931",
-        "ids": ",nc75483931,",
-        "sources": ",nc,",
-        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 33,
-        "dmin": 0.01709,
-        "rms": 0.03,
-        "gap": 59,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 2.1 - 10 km NW of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.83683013916,
-          38.8401679992676,
-          1.89999997615814
-        ]
-      },
-      "id": "nc75483931"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.1,
-        "place": "57 km E of Pedro Bay, Alaska",
-        "time": 1798203745750,
-        "updated": 1798203892792,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmfxcx",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zmfxcx.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 68,
+        "sig": 74,
         "net": "ak",
-        "code": "a2026zmfxcx",
-        "ids": ",aka2026zmfxcx,",
+        "code": "a2026zobasl",
+        "ids": ",aka2026zobasl,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 54,
+        "nst": 56,
         "dmin": 0.1,
-        "rms": 0.6,
-        "gap": 83,
+        "rms": 0.7,
+        "gap": 79,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.1 - 57 km E of Pedro Bay, Alaska"
+        "title": "M 2.2 - 8 km SE of Petersville, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -153.092,
-          59.866,
-          129.7
+          -150.624,
+          62.452,
+          73.8
         ]
       },
-      "id": "aka2026zmfxcx"
+      "id": "aka2026zobasl"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.5,
+        "place": "119 km SE of McCarthy, Alaska",
+        "time": 1798288206944,
+        "updated": 1798288282488,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zoawkk",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zoawkk.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 35,
+        "net": "ak",
+        "code": "a2026zoawkk",
+        "ids": ",aka2026zoawkk,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 8,
+        "dmin": 0.2,
+        "rms": 0.5,
+        "gap": 125,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.5 - 119 km SE of McCarthy, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -141.563,
+          60.592,
+          15.9
+        ]
+      },
+      "id": "aka2026zoawkk"
     }
   ],
   "bbox": [
-    -156.169,
-    38.807834625244,
-    1.7300000190735,
-    -122.79333496094,
-    59.866,
-    129.7
+    -150.624,
+    60.592,
+    13.2,
+    -141.528,
+    62.813,
+    73.8
   ]
 }
