@@ -1,24 +1,464 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798291159000,
+    "generated": 1798378160000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 4
+    "count": 14
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.7,
-        "place": "76 km SSE of Cantwell, Alaska",
-        "time": 1798290630143,
-        "updated": 1798290832663,
+        "mag": 0.9,
+        "place": "110 km S of McCarthy, Alaska",
+        "time": 1798377590773,
+        "updated": 1798377783074,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zocfky",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zocfky.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpyocw",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zpyocw.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 12,
+        "net": "ak",
+        "code": "a2026zpyocw",
+        "ids": ",aka2026zpyocw,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 5,
+        "dmin": 0.1,
+        "rms": 0.5,
+        "gap": 143,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.9 - 110 km S of McCarthy, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -143.117,
+          60.45,
+          5
+        ]
+      },
+      "id": "aka2026zpyocw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.6,
+        "place": "86 km NNW of Aleneva, Alaska",
+        "time": 1798377508009,
+        "updated": 1798377576516,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpymxm",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zpymxm.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 39,
+        "net": "ak",
+        "code": "a2026zpymxm",
+        "ids": ",aka2026zpymxm,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 12,
+        "dmin": 0.2,
+        "rms": 0.4,
+        "gap": 129,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.6 - 86 km NNW of Aleneva, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.63,
+          58.74,
+          9
+        ]
+      },
+      "id": "aka2026zpymxm"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.67,
+        "place": "11 km ESE of Julian, CA",
+        "time": 1798377230760,
+        "updated": 1798377438658,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381095",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41381095.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 7,
+        "net": "ci",
+        "code": "41381095",
+        "ids": ",ci41381095,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 30,
+        "dmin": 0.09386,
+        "rms": 0.14,
+        "gap": 66,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.7 - 11 km ESE of Julian, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.4925,
+          33.04883,
+          13.85
+        ]
+      },
+      "id": "ci41381095"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.6,
+        "place": "9 km ESE of Happy Valley, Alaska",
+        "time": 1798377021354,
+        "updated": 1798377089005,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpyfxw",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zpyfxw.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 39,
+        "net": "ak",
+        "code": "a2026zpyfxw",
+        "ids": ",aka2026zpyfxw,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 15,
+        "dmin": 0.4,
+        "rms": 0.3,
+        "gap": 161,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.6 - 9 km ESE of Happy Valley, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.584,
+          59.902,
+          71.5
+        ]
+      },
+      "id": "aka2026zpyfxw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.79,
+        "place": "11 km ESE of Julian, CA",
+        "time": 1798376948010,
+        "updated": 1798377150496,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381087",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41381087.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 10,
+        "net": "ci",
+        "code": "41381087",
+        "ids": ",ci41381087,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 34,
+        "dmin": 0.09283,
+        "rms": 0.16,
+        "gap": 56,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.8 - 11 km ESE of Julian, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.49317,
+          33.05033,
+          13.18
+        ]
+      },
+      "id": "ci41381087"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.19,
+        "place": "10 km ESE of Julian, CA",
+        "time": 1798376771030,
+        "updated": 1798376983985,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381079",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41381079.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 22,
+        "net": "ci",
+        "code": "41381079",
+        "ids": ",ci41381079,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 54,
+        "dmin": 0.05833,
+        "rms": 0.17,
+        "gap": 37,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.2 - 10 km ESE of Julian, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.497,
+          33.04617,
+          12.95
+        ]
+      },
+      "id": "ci41381079"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.95,
+        "place": "21 km ESE of Ridgecrest, CA",
+        "time": 1798376445910,
+        "updated": 1798376651464,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381071",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41381071.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 14,
+        "net": "ci",
+        "code": "41381071",
+        "ids": ",ci41381071,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 18,
+        "dmin": 0.08122,
+        "rms": 0.12,
+        "gap": 63,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.0 - 21 km ESE of Ridgecrest, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.45617,
+          35.55683,
+          6.35
+        ]
+      },
+      "id": "ci41381071"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.91,
+        "place": "26 km E of Alamo, Nevada",
+        "time": 1798375769696,
+        "updated": 1798376027439,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928620",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nn00928620.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 56,
+        "net": "nn",
+        "code": "00928620",
+        "ids": ",nn00928620,",
+        "sources": ",nn,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 0.668,
+        "rms": 0.3221,
+        "gap": 94,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.9 - 26 km E of Alamo, Nevada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.8623,
+          37.3472,
+          15.9961
+        ]
+      },
+      "id": "nn00928620"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.1,
+        "place": "5 km NNW of The Geysers, CA",
+        "time": 1798375647230,
+        "updated": 1798375743026,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484696",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484696.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 19,
+        "net": "nc",
+        "code": "75484696",
+        "ids": ",nc75484696,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 16,
+        "dmin": 0.01107,
+        "rms": 0.02,
+        "gap": 55,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.1 - 5 km NNW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.788833618164,
+          38.8178329467773,
+          2.08999991416931
+        ]
+      },
+      "id": "nc75484696"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.55,
+        "place": "28 km NNE of Nellis Air Force Base, Nevada",
+        "time": 1798375232224,
+        "updated": 1798375453013,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928617",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nn00928617.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 37,
+        "net": "nn",
+        "code": "00928617",
+        "ids": ",nn00928617,",
+        "sources": ",nn,",
+        "types": ",origin,phase-data,",
+        "nst": 21,
+        "dmin": 0.794,
+        "rms": 0.2525,
+        "gap": 209,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.6 - 28 km NNE of Nellis Air Force Base, Nevada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.9946,
+          36.4978,
+          0.0078
+        ]
+      },
+      "id": "nn00928617"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.1,
+        "place": "61 km W of Salamatof, Alaska",
+        "time": 1798375193623,
+        "updated": 1798375281454,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpxfjx",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zpxfjx.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 19,
+        "net": "ak",
+        "code": "a2026zpxfjx",
+        "ids": ",aka2026zpxfjx,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 17,
+        "dmin": 0.1,
+        "rms": 0.3,
+        "gap": 96,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.1 - 61 km W of Salamatof, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.451,
+          60.639,
+          94.6
+        ]
+      },
+      "id": "aka2026zpxfjx"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.7,
+        "place": "40 km SSW of Skwentna, Alaska",
+        "time": 1798375007865,
+        "updated": 1798375103459,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpxcuc",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zpxcuc.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -27,155 +467,115 @@
         "tsunami": 0,
         "sig": 44,
         "net": "ak",
-        "code": "a2026zocfky",
-        "ids": ",aka2026zocfky,",
+        "code": "a2026zpxcuc",
+        "ids": ",aka2026zpxcuc,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 12,
-        "dmin": 0.2,
-        "rms": 0.8,
-        "gap": 90,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.7 - 76 km SSE of Cantwell, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -148.129,
-          62.813,
-          61.1
-        ]
-      },
-      "id": "aka2026zocfky"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.3,
-        "place": "118 km SE of McCarthy, Alaska",
-        "time": 1798288737393,
-        "updated": 1798288821965,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zobece",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zobece.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 26,
-        "net": "ak",
-        "code": "a2026zobece",
-        "ids": ",aka2026zobece,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 7,
-        "dmin": 0.2,
+        "nst": 38,
+        "dmin": 0.3,
         "rms": 0.6,
-        "gap": 114,
+        "gap": 108,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.3 - 118 km SE of McCarthy, Alaska"
+        "title": "M 1.7 - 40 km SSW of Skwentna, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -141.528,
-          60.613,
-          13.2
+          -151.648,
+          61.647,
+          79.9
         ]
       },
-      "id": "aka2026zobece"
+      "id": "aka2026zpxcuc"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.2,
-        "place": "8 km SE of Petersville, Alaska",
-        "time": 1798288503615,
-        "updated": 1798288683168,
+        "mag": 0.6,
+        "place": "9 km N of Banning, CA",
+        "time": 1798374886420,
+        "updated": 1798375097869,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zobasl",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zobasl.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381063",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41381063.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 74,
+        "sig": 6,
+        "net": "ci",
+        "code": "41381063",
+        "ids": ",ci41381063,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 30,
+        "dmin": 0.1058,
+        "rms": 0.14,
+        "gap": 52,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.6 - 9 km N of Banning, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.86217,
+          34.007,
+          8.73
+        ]
+      },
+      "id": "ci41381063"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.8,
+        "place": "16 km NNE of Nabesna, Alaska",
+        "time": 1798374732050,
+        "updated": 1798374882997,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpwxxf",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zpwxxf.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 50,
         "net": "ak",
-        "code": "a2026zobasl",
-        "ids": ",aka2026zobasl,",
+        "code": "a2026zpwxxf",
+        "ids": ",aka2026zpwxxf,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 56,
+        "nst": 13,
         "dmin": 0.1,
-        "rms": 0.7,
-        "gap": 79,
+        "rms": 0.6,
+        "gap": 103,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.2 - 8 km SE of Petersville, Alaska"
+        "title": "M 1.8 - 16 km NNE of Nabesna, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -150.624,
-          62.452,
-          73.8
+          -142.893,
+          62.512,
+          5
         ]
       },
-      "id": "aka2026zobasl"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.5,
-        "place": "119 km SE of McCarthy, Alaska",
-        "time": 1798288206944,
-        "updated": 1798288282488,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zoawkk",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zoawkk.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 35,
-        "net": "ak",
-        "code": "a2026zoawkk",
-        "ids": ",aka2026zoawkk,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.2,
-        "rms": 0.5,
-        "gap": 125,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.5 - 119 km SE of McCarthy, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -141.563,
-          60.592,
-          15.9
-        ]
-      },
-      "id": "aka2026zoawkk"
+      "id": "aka2026zpwxxf"
     }
   ],
   "bbox": [
-    -150.624,
-    60.592,
-    13.2,
-    -141.528,
-    62.813,
-    73.8
+    -153.63,
+    33.04617,
+    0.0078,
+    -114.8623,
+    62.512,
+    94.6
   ]
 }
