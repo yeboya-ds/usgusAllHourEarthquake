@@ -1,221 +1,141 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798640901000,
+    "generated": 1798727988000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 5
+    "count": 3
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.8,
-        "place": "43 km WNW of Clam Gulch, Alaska",
-        "time": 1798640309860,
-        "updated": 1798640392418,
+        "mag": 1.92,
+        "place": "15 km SW of Toms Place, CA",
+        "time": 1798727315360,
+        "updated": 1798727411192,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvoorz",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zvoorz.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486221",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75486221.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 50,
-        "net": "ak",
-        "code": "a2026zvoorz",
-        "ids": ",aka2026zvoorz,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 16,
-        "dmin": 0.2,
-        "rms": 0.4,
-        "gap": 137,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.8 - 43 km WNW of Clam Gulch, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -152.104,
-          60.397,
-          90.9
-        ]
-      },
-      "id": "aka2026zvoorz"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1,
-        "place": "2 km NE of The Geysers, CA",
-        "time": 1798640079540,
-        "updated": 1798640174222,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485801",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75485801.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 15,
+        "sig": 57,
         "net": "nc",
-        "code": "75485801",
-        "ids": ",nc75485801,",
+        "code": "75486221",
+        "ids": ",nc75486221,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 7,
-        "dmin": 0.01745,
-        "rms": 0.03,
-        "gap": 202,
+        "nst": 8,
+        "dmin": 0.14,
+        "rms": 0.05,
+        "gap": 204,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.0 - 2 km NE of The Geysers, CA"
+        "title": "M 1.9 - 15 km SW of Toms Place, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.742668151855,
-          38.7893333435059,
-          0.239999994635582
+          -118.820999145508,
+          37.4828338623047,
+          3.94000005722046
         ]
       },
-      "id": "nc75485801"
+      "id": "nc75486221"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.15,
-        "place": "7 km SW of Devore, CA",
-        "time": 1798638050640,
-        "updated": 1798638693600,
+        "mag": 2.1,
+        "place": "52 km E of Clear, Alaska",
+        "time": 1798727002501,
+        "updated": 1798727101756,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382207",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41382207.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxktlv",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zxktlv.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 20,
-        "net": "ci",
-        "code": "41382207",
-        "ids": ",ci41382207,",
-        "sources": ",ci,",
-        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
-        "nst": 41,
-        "dmin": 0.02917,
-        "rms": 0.15,
-        "gap": 58,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.2 - 7 km SW of Devore, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.45117,
-          34.171,
-          5.1
-        ]
-      },
-      "id": "ci41382207"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.28,
-        "place": "4 km NE of Verden, Oklahoma",
-        "time": 1798637687217,
-        "updated": 1798637826175,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ok2026zogj",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ok2026zogj.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 80,
-        "net": "ok",
-        "code": "2026zogj",
-        "ids": ",ok2026zogj,",
-        "sources": ",ok,",
-        "types": ",origin,phase-data,",
-        "nst": 12,
-        "dmin": 0.1004988551,
-        "rms": 1.08218389,
-        "gap": 78.98370361,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.3 - 4 km NE of Verden, Oklahoma"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -98.05535889,
-          35.11829376,
-          5.239805698
-        ]
-      },
-      "id": "ok2026zogj"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2,
-        "place": "17 km S of Skwentna, Alaska",
-        "time": 1798637332581,
-        "updated": 1798637432734,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvmxqp",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zvmxqp.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 62,
+        "sig": 68,
         "net": "ak",
-        "code": "a2026zvmxqp",
-        "ids": ",aka2026zvmxqp,",
+        "code": "a2026zxktlv",
+        "ids": ",aka2026zxktlv,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 27,
-        "dmin": 0.2,
-        "rms": 0.5,
-        "gap": 102,
+        "nst": 10,
+        "dmin": 0.3,
+        "rms": 0.7,
+        "gap": 94,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.0 - 17 km S of Skwentna, Alaska"
+        "title": "M 2.1 - 52 km E of Clear, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.391,
-          61.834,
-          74.1
+          -148.103,
+          64.202,
+          8.4
         ]
       },
-      "id": "aka2026zvmxqp"
+      "id": "aka2026zxktlv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.48,
+        "place": "31 km SW of Petrolia, CA",
+        "time": 1798725146650,
+        "updated": 1798727234846,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486206",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75486206.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 95,
+        "net": "nc",
+        "code": "75486206",
+        "ids": ",nc75486206,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 7,
+        "dmin": 0.2193,
+        "rms": 0.02,
+        "gap": 267,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.5 - 31 km SW of Petrolia, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.562164306641,
+          40.1474990844727,
+          6.34000015258789
+        ]
+      },
+      "id": "nc75486206"
     }
   ],
   "bbox": [
-    -152.104,
-    34.171,
-    0.23999999463558,
-    -98.05535889,
-    61.834,
-    90.9
+    -148.103,
+    37.482833862305,
+    3.9400000572205,
+    -118.82099914551,
+    64.202,
+    8.4
   ]
 }
