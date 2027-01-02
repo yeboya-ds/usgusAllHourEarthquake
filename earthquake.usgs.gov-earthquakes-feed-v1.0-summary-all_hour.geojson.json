@@ -1,64 +1,304 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798815780000,
+    "generated": 1798897821000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 7
+    "count": 12
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.46,
-        "place": "1 km SW of Brawley, CA",
-        "time": 1798815003620,
-        "updated": 1798815221272,
+        "mag": 2.68,
+        "place": "14 km N of Warner Springs, CA",
+        "time": 1798897670540,
+        "updated": 1798897795296,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382799",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41382799.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41383023",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41383023.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 33,
+        "sig": 110,
         "net": "ci",
-        "code": "41382799",
-        "ids": ",ci41382799,",
+        "code": "41383023",
+        "ids": ",ci41383023,",
         "sources": ",ci,",
         "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 25,
-        "dmin": 0.07258,
-        "rms": 0.27,
-        "gap": 48,
+        "nst": 108,
+        "dmin": 0.1011,
+        "rms": 0.239999995,
+        "gap": 20,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.5 - 1 km SW of Brawley, CA"
+        "title": "M 2.7 - 14 km N of Warner Springs, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.5365,
-          32.97133,
-          8.5
+          -116.658,
+          33.40533,
+          4.2
         ]
       },
-      "id": "ci41382799"
+      "id": "ci41383023"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.79,
+        "place": "6 km SSW of Pāhala, Hawaii",
+        "time": 1798897519500,
+        "updated": 1798897727160,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75092967",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75092967.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 49,
+        "net": "hv",
+        "code": "75092967",
+        "ids": ",hv75092967,",
+        "sources": ",hv,",
+        "types": ",origin,phase-data,",
+        "nst": 18,
+        "dmin": 0.1316,
+        "rms": 0.239999995,
+        "gap": 213,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.8 - 6 km SSW of Pāhala, Hawaii"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.49983215332,
+          19.1478328704834,
+          28.0900001525879
+        ]
+      },
+      "id": "hv75092967"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.81,
+        "place": "11 km WNW of Cobb, CA",
+        "time": 1798897246190,
+        "updated": 1798897341543,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75487101",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75487101.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 10,
+        "net": "nc",
+        "code": "75487101",
+        "ids": ",nc75487101,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 11,
+        "dmin": 0.01185,
+        "rms": 0.04,
+        "gap": 132,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.8 - 11 km WNW of Cobb, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.84349822998,
+          38.8486671447754,
+          1.9099999666214
+        ]
+      },
+      "id": "nc75487101"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.7,
+        "place": "65 km WNW of Beluga, Alaska",
+        "time": 1798896910455,
+        "updated": 1798896993883,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acxdpr",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027acxdpr.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 8,
+        "net": "ak",
+        "code": "a2027acxdpr",
+        "ids": ",aka2027acxdpr,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 7,
+        "dmin": 0.1,
+        "rms": 0.3,
+        "gap": 125,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.7 - 65 km WNW of Beluga, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.243,
+          61.318,
+          5
+        ]
+      },
+      "id": "aka2027acxdpr"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.1,
+        "place": "38 km N of Valdez, Alaska",
+        "time": 1798896230047,
+        "updated": 1798896372156,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acwvdq",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027acwvdq.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 68,
+        "net": "ak",
+        "code": "a2027acwvdq",
+        "ids": ",aka2027acwvdq,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 48,
+        "dmin": 0.2,
+        "rms": 0.8,
+        "gap": 45,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.1 - 38 km N of Valdez, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -146.429,
+          61.475,
+          17.5
+        ]
+      },
+      "id": "aka2027acwvdq"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.73,
+        "place": "5 km SSE of Pāhala, Hawaii",
+        "time": 1798895977650,
+        "updated": 1798896194360,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75092957",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75092957.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 46,
+        "net": "hv",
+        "code": "75092957",
+        "ids": ",hv75092957,",
+        "sources": ",hv,",
+        "types": ",origin,phase-data,",
+        "nst": 19,
+        "dmin": 0.1035,
+        "rms": 0.209999993,
+        "gap": 211,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.7 - 5 km SSE of Pāhala, Hawaii"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.466506958008,
+          19.156665802002,
+          30.5100002288818
+        ]
+      },
+      "id": "hv75092957"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.73,
+        "place": "11 km NW of The Geysers, CA",
+        "time": 1798895837740,
+        "updated": 1798895935295,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75487096",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75487096.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 8,
+        "net": "nc",
+        "code": "75487096",
+        "ids": ",nc75487096,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 9,
+        "dmin": 0.01098,
+        "rms": 0.03,
+        "gap": 130,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.7 - 11 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.845664978027,
+          38.8461685180664,
+          1.72000002861023
+        ]
+      },
+      "id": "nc75487096"
     },
     {
       "type": "Feature",
       "properties": {
         "mag": 2.6,
-        "place": "4 km WNW of Ridgeway, Alaska",
-        "time": 1798814687613,
-        "updated": 1798814776397,
+        "place": "8 km NE of Nikiski, Alaska",
+        "time": 1798895575867,
+        "updated": 1798895802568,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abdnek",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027abdnek.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acwlva",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027acwlva.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -67,235 +307,195 @@
         "tsunami": 0,
         "sig": 104,
         "net": "ak",
-        "code": "a2027abdnek",
-        "ids": ",aka2027abdnek,",
+        "code": "a2027acwlva",
+        "ids": ",aka2027acwlva,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 46,
-        "dmin": 0.5,
+        "nst": 76,
+        "dmin": 0,
         "rms": 0.7,
-        "gap": 48,
+        "gap": 43,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.6 - 4 km WNW of Ridgeway, Alaska"
+        "title": "M 2.6 - 8 km NE of Nikiski, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.164,
-          60.549,
-          1.3
+          -151.184,
+          60.743,
+          64.7
         ]
       },
-      "id": "aka2027abdnek"
+      "id": "aka2027acwlva"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.8,
-        "place": "58 km S of Whites City, New Mexico",
-        "time": 1798814100298,
-        "updated": 1798815372758,
+        "mag": 1.59090429544449,
+        "place": "12 km NE of Ashford, Washington",
+        "time": 1798895472270,
+        "updated": 1798895579180,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2027abczxs",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/tx2027abczxs.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714154281",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/uw714154281.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 39,
+        "net": "uw",
+        "code": "714154281",
+        "ids": ",uw714154281,",
+        "sources": ",uw,",
+        "types": ",origin,phase-data,",
+        "nst": 34,
+        "dmin": 0.01584,
+        "rms": 0.109999999,
+        "gap": 59,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.6 - 12 km NE of Ashford, Washington"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.928497314453,
+          46.8491668701172,
+          7.21000003814697
+        ]
+      },
+      "id": "uw714154281"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.68,
+        "place": "13 km NW of Puerto Real, Puerto Rico",
+        "time": 1798895013520,
+        "updated": 1798897030880,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542818",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71542818.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 121,
-        "net": "tx",
-        "code": "2027abczxs",
-        "ids": ",us7000u9rz,tx2027abczxs,",
-        "sources": ",us,tx,",
+        "sig": 110,
+        "net": "pr",
+        "code": "71542818",
+        "ids": ",pr71542818,",
+        "sources": ",pr,",
         "types": ",origin,phase-data,",
-        "nst": 43,
-        "dmin": 0,
-        "rms": 0.2,
-        "gap": 67,
-        "magType": "ml",
+        "nst": 13,
+        "dmin": 0.1276,
+        "rms": 0.22,
+        "gap": 244,
+        "magType": "md",
         "type": "earthquake",
-        "title": "M 2.8 - 58 km S of Whites City, New Mexico"
+        "title": "M 2.7 - 13 km NW of Puerto Real, Puerto Rico"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.442,
-          31.653,
-          6.0999
+          -67.2681666666667,
+          18.1666666666667,
+          14.61
         ]
       },
-      "id": "tx2027abczxs"
+      "id": "pr71542818"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 3.1,
-        "place": "58 km SSE of King Salmon, Alaska",
-        "time": 1798813166333,
-        "updated": 1798813453069,
+        "mag": 1.2,
+        "place": "38 km WNW of Happy Valley, Alaska",
+        "time": 1798894833958,
+        "updated": 1798895003456,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abcrej",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027abcrej.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acwbjj",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027acwbjj.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 148,
+        "sig": 22,
         "net": "ak",
-        "code": "a2027abcrej",
-        "ids": ",aka2027abcrej,",
+        "code": "a2027acwbjj",
+        "ids": ",aka2027acwbjj,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 97,
-        "dmin": 0.2,
-        "rms": 0.7,
-        "gap": 127,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.1 - 58 km SSE of King Salmon, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -156.273,
-          58.204,
-          164.3
-        ]
-      },
-      "id": "aka2027abcrej"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.63,
-        "place": "6 km N of Lake Henshaw, CA",
-        "time": 1798813072700,
-        "updated": 1798813721430,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382791",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41382791.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 41,
-        "net": "ci",
-        "code": "41382791",
-        "ids": ",ci41382791,",
-        "sources": ",ci,",
-        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 64,
-        "dmin": 0.06235,
-        "rms": 0.21,
-        "gap": 23,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.6 - 6 km N of Lake Henshaw, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.76817,
-          33.298,
-          8.59
-        ]
-      },
-      "id": "ci41382791"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.26,
-        "place": "2 km W of Pāhala, Hawaii",
-        "time": 1798813047250,
-        "updated": 1798813261000,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75092632",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75092632.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 79,
-        "net": "hv",
-        "code": "75092632",
-        "ids": ",hv75092632,",
-        "sources": ",hv,",
-        "types": ",origin,phase-data,",
-        "nst": 39,
-        "dmin": 0.04067,
-        "rms": 0.189999998,
-        "gap": 118,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 2.3 - 2 km W of Pāhala, Hawaii"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -155.504501342773,
-          19.2078342437744,
-          31.2099990844727
-        ]
-      },
-      "id": "hv75092632"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.99,
-        "place": "6 km NNW of Pinnacles, CA",
-        "time": 1798812429200,
-        "updated": 1798812527592,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486631",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75486631.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 15,
-        "net": "nc",
-        "code": "75486631",
-        "ids": ",nc75486631,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
         "nst": 6,
-        "dmin": 0.008926,
-        "rms": 0.04,
-        "gap": 162,
-        "magType": "md",
+        "dmin": 0.3,
+        "rms": 0.8,
+        "gap": 255,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.0 - 6 km NNW of Pinnacles, CA"
+        "title": "M 1.2 - 38 km WNW of Happy Valley, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.182502746582,
-          36.5803337097168,
-          5.07000017166138
+          -152.39,
+          60.057,
+          42.1
         ]
       },
-      "id": "nc75486631"
+      "id": "aka2027acwbjj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2,
+        "place": "42 km ENE of Pedro Bay, Alaska",
+        "time": 1798894624653,
+        "updated": 1798894732581,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acvyin",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027acvyin.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 62,
+        "net": "ak",
+        "code": "a2027acvyin",
+        "ids": ",aka2027acvyin,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 46,
+        "dmin": 0.2,
+        "rms": 0.6,
+        "gap": 106,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.0 - 42 km ENE of Pedro Bay, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.395,
+          59.915,
+          128.4
+        ]
+      },
+      "id": "aka2027acvyin"
     }
   ],
   "bbox": [
-    -156.273,
-    19.207834243774,
-    1.3,
-    -104.442,
-    60.549,
-    164.3
+    -155.49983215332,
+    18.166666666667,
+    1.7200000286102,
+    -67.268166666667,
+    61.475,
+    128.4
   ]
 }
